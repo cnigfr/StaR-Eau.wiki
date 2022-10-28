@@ -1,3 +1,14 @@
+# Station de traitement des eaux usées
+Ensemble des installations et dispositifs permettant d'épurer les eaux usées en vue de leur rejet dans l'environnement.(Encyclopédie de l'hydrologie urbaine et de l'assainissement) - Anciennement appelé station d'épuration
+
+| Utilisation | Type | symbole | point insertion | orienté | nom fichier |
+|-------------|----|--------|--------|--------|--------|
+| **ENS** | ![point](https://www.svgrepo.com/download/399217/point.svg) | ![ass_steu](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png) | Centre | non | [ASS_STEU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_STEU.svg) |
+| **EXP** | ![point](https://www.svgrepo.com/download/399217/point.svg) | ![ass_steu](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png) | Centre | non | [ASS_STEU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_STEU.svg) |
+| **TRVX** | ![point](https://www.svgrepo.com/download/399217/point.svg) | ![ass_steu](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png) | Centre | non | [ASS_STEU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_STEU.svg) |
+
+
+
 | **objet** | **définition** | **précisions** | **Echelle plan ensemble<br>Type** | **Echelle plan ensemble<br>Symbole** | **Echelle exploitation<br>type** | **Echelle exploitation<br>Symbole** | **Echelle Travaux<br>type** | **Echelle Travaux<br>Symbole** | **point insertion** | **orienté** | **nom fichier** |
 |-----------|----------------|----------------|-----------------------|--------------------------|-----------------------|--------------------------|-----------------------|--------------------------|---------------------|-------------|-----------------|
 Station de traitement des eaux usées |	Ensemble des installations et dispositifs permettant d'épurer les eaux usées en vue de leur rejet dans l'environnement.(Encyclopédie de l'hydrologie urbaine et de l'assainissement) | Anciennement appelé station d'épuration | Ponctuel |![ass_steu](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png) | Ponctuel |![ass_steu](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png) | NA | | centre | non | [ASS_STEU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_STEU.svg)
