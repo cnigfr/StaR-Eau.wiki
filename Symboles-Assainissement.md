@@ -1,7 +1,7 @@
 # Station de traitement des eaux usées
 Ensemble des installations et dispositifs permettant d'épurer les eaux usées en vue de leur rejet dans l'environnement.(Encyclopédie de l'hydrologie urbaine et de l'assainissement) - Anciennement appelé station d'épuration
 
-| Utilisation | Type | symbole | point insertion | orienté | nom fichier |
+| Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----|--------|:--------:|:--------:|--------|
 | **ENS** | ![point](https://github.com/AlainPasquier/Reseaux-eaux_CNIG/blob/schema_raepa/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png" alt="drawing" width="50"/> | Centre | non | [ASS_STEU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_STEU.svg) |
 | **EXP** | ![point](https://github.com/AlainPasquier/Reseaux-eaux_CNIG/blob/schema_raepa/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png" alt="drawing" width="50"/> | Centre | non | [ASS_STEU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_STEU.svg) |
@@ -9,7 +9,7 @@ Ensemble des installations et dispositifs permettant d'épurer les eaux usées e
 
 # Bassin ciel ouvert
 Ouvrage de stockage des eaux usées et/ou pluviales non enterré
-| Utilisation | Type | symbole | point insertion | orienté | nom fichier |
+| Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----|--------|:--------:|:--------:|--------|
 | **ENS** | ![point](https://github.com/AlainPasquier/Reseaux-eaux_CNIG/blob/schema_raepa/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_BASSINCO.png" alt="drawing" width="50"/> | Centre | non | [ASS_BASSINCO](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO.svg) |
 | **EXP** | ![point](https://github.com/AlainPasquier/Reseaux-eaux_CNIG/blob/schema_raepa/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_BASSINCO.png" alt="drawing" width="50"/> | Centre | non | [ASS_BASSINCO](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO.svg) |
