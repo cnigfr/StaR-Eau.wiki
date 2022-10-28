@@ -38,8 +38,8 @@ Dispositif permettant l'évacuation directe des eaux pluviales dans le sol.
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
-| **ENS** | ![point](https://github.com/AlainPasquier/Reseaux-eaux_CNIG/blob/schema_raepa/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PUITINFILTRATION.png" width="50"/> | Centre | non | [ASS_PUITINFILTRATION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_PUITINFILTRATION.svg) |
-| **EXP** | ![point](https://github.com/AlainPasquier/Reseaux-eaux_CNIG/blob/schema_raepa/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PUITINFILTRATION.png" width="50"/> | Centre | non | [ASS_PUITINFILTRATION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_PUITINFILTRATION.svg) |
+| **ENS** | ![point](https://github.com/AlainPasquier/Reseaux-eaux_CNIG/blob/schema_raepa/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PUITSINFILTRATION.png" width="50"/> | Centre | non | [ASS_PUITSINFILTRATION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_PUITSINFILTRATION.svg) |
+| **EXP** | ![point](https://github.com/AlainPasquier/Reseaux-eaux_CNIG/blob/schema_raepa/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PUITSINFILTRATION.png" width="50"/> | Centre | non | [ASS_PUITSINFILTRATION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_PUITSINFILTRATION.svg) |
 | **TRVX** | - | - | - | - | - |
 
 # Regard
