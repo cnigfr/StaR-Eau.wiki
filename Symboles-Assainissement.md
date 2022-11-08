@@ -51,8 +51,10 @@ Ouvrage vertical d'accès au réseau
 | **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_REGARD.png" width="50"/> | Centre | non | [ASS_REGARD](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_REGARD.svg) |
 | **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_REGARD.png" width="50"/> | Centre | non | [ASS_REGARD](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_REGARD.svg) |
 
-# Fossé
-Ouvrage linéaire à ciel ouvert dans lequel les eaux pluviales sont recueillies. Les fossés permettent de réguler les eaux en les infiltrant dans le sol ou en ralentissant l'écoulement
+# Fossé, Canal, Noue
+Fossé : Ouvrage linéaire à ciel ouvert dans lequel les eaux pluviales sont recueillies. Les fossés permettent de réguler les eaux en les infiltrant dans le sol ou en ralentissant l'écoulement.
+Canal : Ouvrage hydraulique alimenté par prélèvement d'eau des cours d'eau ou plans d'eau et principalement destiné à la navigation, le drainage, l'irrigation ou la régulation des débits.
+Noue : Fossé large, peu profond, souvent enherbé, susceptible de stocker des eaux de ruissellement.
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----|--------|:--------:|:--------:|--------|
