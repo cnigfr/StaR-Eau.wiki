@@ -3,16 +3,16 @@ Ensemble des installations et dispositifs permettant d'épurer les eaux usées e
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
-| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png" width="50"/> | Centre | non | [ASS_STEU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_STEU.svg) |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png" width="50"/> | Centre | non | [ASS_STEU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_STEU.svg) |
+| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png" width="50"/> | Centre | non | [ASS_STEU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_STEU.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_STEU.png" width="50"/> | Centre | non | [ASS_STEU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_STEU.svg) |
 | **TRVX** | - | - | - | - | - |
 
 # Bassin à ciel ouvert
 Ouvrage de stockage des eaux usées et/ou pluviales non enterré
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
-| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_BASSINCO.png" width="50"/> | Centre | non | [ASS_BASSINCO](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO.svg)<br>[ASS_BASSINCO_M](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO_M.svg)<br>[ASS_BASSINCO_C](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO_C.svg) |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_BASSINCO.png" width="50"/> | Centre | non | [ASS_BASSINCO](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO.svg)<br> [ASS_BASSINCO_M](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO_M.svg)<br> [ASS_BASSINCO_C](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO_C.svg) |
+| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_BASSINCO.png" width="50"/> | Centre | non | [ASS_BASSINCO](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO.svg)<br>[ASS_BASSINCO_M](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO_M.svg)<br>[ASS_BASSINCO_C](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO_C.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_BASSINCO.png" width="50"/> | Centre | non | [ASS_BASSINCO](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO.svg)<br> [ASS_BASSINCO_M](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO_M.svg)<br> [ASS_BASSINCO_C](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINCO_C.svg) |
 | **TRVX** | - | - | - | - | - |
 
 # Bassin enterré
@@ -20,8 +20,8 @@ Ouvrage de stockage des eaux usées et/ou pluviales souterrain
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
-| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_BASSINE.png" width="50"/> | Centre | non | [ASS_BASSINE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE.svg)<br>[ASS_BASSINE_M](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE_M.svg)<br>[ASS_BASSINE_C](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE_C.svg) |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_BASSINE.png" width="50"/> | Centre | non | [ASS_BASSINE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE.svg)<br>[ASS_BASSINE_M](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE_M.svg)<br>[ASS_BASSINE_C](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE_C.svg) |
+| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_BASSINE.png" width="50"/> | Centre | non | [ASS_BASSINE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE.svg)<br>[ASS_BASSINE_M](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE_M.svg)<br>[ASS_BASSINE_C](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE_C.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_BASSINE.png" width="50"/> | Centre | non | [ASS_BASSINE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE.svg)<br>[ASS_BASSINE_M](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE_M.svg)<br>[ASS_BASSINE_C](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_BASSINE_C.svg) |
 | **TRVX** | - | - | - | - | - |
 
 # Chambre de dépollution
@@ -29,8 +29,8 @@ Ouvrage destiné à piéger des particules par sédimentation - Également appel
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
-| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_CHAMBREDEPOLLUTION.png" width="50"/> | Centre | non | [ASS_CHAMBREDEPOLLUTION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_CHAMBREDEPOLLUTION.svg) |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_CHAMBREDEPOLLUTION.png" width="50"/> | Centre | non | [ASS_CHAMBREDEPOLLUTION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_CHAMBREDEPOLLUTION.svg) |
+| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_CHAMBREDEPOLLUTION.png" width="50"/> | Centre | non | [ASS_CHAMBREDEPOLLUTION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_CHAMBREDEPOLLUTION.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_CHAMBREDEPOLLUTION.png" width="50"/> | Centre | non | [ASS_CHAMBREDEPOLLUTION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_CHAMBREDEPOLLUTION.svg) |
 | **TRVX** | - | - | - | - | - |
 
 # Puits d'infiltration
@@ -38,8 +38,8 @@ Dispositif permettant l'évacuation directe des eaux pluviales dans le sol.
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
-| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PUITSINFILTRATION.png" width="50"/> | Centre | non | [ASS_PUITSINFILTRATION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_PUITSINFILTRATION.svg) |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PUITSINFILTRATION.png" width="50"/> | Centre | non | [ASS_PUITSINFILTRATION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_PUITSINFILTRATION.svg) |
+| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PUITSINFILTRATION.png" width="50"/> | Centre | non | [ASS_PUITSINFILTRATION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_PUITSINFILTRATION.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PUITSINFILTRATION.png" width="50"/> | Centre | non | [ASS_PUITSINFILTRATION](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_PUITSINFILTRATION.svg) |
 | **TRVX** | - | - | - | - | - |
 
 # Regard
@@ -48,14 +48,14 @@ Ouvrage vertical d'accès au réseau
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_REGARD.png" width="50"/> | Centre | non | [ASS_REGARD](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_REGARD.svg) |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_REGARD.png" width="50"/> | Centre | non | [ASS_REGARD](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_REGARD.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_REGARD.png" width="50"/> | Centre | non | [ASS_REGARD](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_REGARD.svg) |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_REGARD.png" width="50"/> | Centre | non | [ASS_REGARD](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg_nb/ASS_REGARD.svg) |
 
 # Fossé
 Ouvrage linéaire à ciel ouvert dans lequel les eaux pluviales sont recueillies. Les fossés permettent de réguler les eaux en les infiltrant dans le sol ou en ralentissant l'écoulement
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----|--------|:--------:|:--------:|--------|
-| **ENS** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/fossenb.svg" width="50"/>  | NA | NA |  |
-| **EXP** | ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/Foss%C3%A9.png" alt="drawing" width="50"/> | NA | NA |  |
-| **TRVX** | ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/Foss%C3%A9.png" alt="drawing" width="50"/> | NA | NA |  |
+| **ENS** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/fossenb.svg" width="50"/>  | NA | NA |  |
+| **EXP** | ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/Foss%C3%A9.png" alt="drawing" width="50"/> | NA | NA |  |
+| **TRVX** | ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/Foss%C3%A9.png" alt="drawing" width="50"/> | NA | NA |  |
