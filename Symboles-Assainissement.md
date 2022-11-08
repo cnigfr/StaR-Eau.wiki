@@ -56,6 +56,6 @@ Ouvrage linéaire à ciel ouvert dans lequel les eaux pluviales sont recueillies
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----|--------|:--------:|:--------:|--------|
-| **ENS** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/Foss%C3%A9.png" width="50"/>  | NA | NA |  |
+| **ENS** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/fossenb.svg" width="50"/>  | NA | NA |  |
 | **EXP** | ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/Foss%C3%A9.png" alt="drawing" width="50"/> | NA | NA |  |
 | **TRVX** | ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/wiki/wiki/Foss%C3%A9.png" alt="drawing" width="50"/> | NA | NA |  |
