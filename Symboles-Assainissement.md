@@ -57,8 +57,8 @@ Ouvrage vertical d'accès au réseau
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PT_BRANCHEMENT.png" width="50"/> | Centre | Libre | [AVALOIR](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/ASS_AVALOIR.svg) |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_AVALOIR.png" width="50"/> | Centre | Libre | [ASS_PT_BRANCHEMENT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/ASS_AVALOIR.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_AVALOIR.png" width="50"/> | Centre | Libre | [ASS_AVALOIR](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/ASS_AVALOIR.svg) |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_AVALOIR.png" width="50"/> | Centre | Libre | [ASS_AVALOIR](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/ASS_AVALOIR.svg) |
 
 # Point de raccordement
 Ouvrage permettant l'accès au branchement afin de l'inspecter, d'assurer sa maintenance et son entretien  
@@ -67,7 +67,7 @@ Ouvrage permettant l'accès au branchement afin de l'inspecter, d'assurer sa mai
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
 | **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PT_RACCORDEMENT.png" width="50"/> | Centre | Libre | [ASS_PT_RACCORDEMENT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/ASS_PT_RACCORDEMENT.svg) |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PT_BRANCHEMENT.png" width="50"/> | Centre | Libre | [ASS_PT_RACCORDEMENT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/ASS_PT_RACCORDEMENT.svg) |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_PT_RACCORDEMENT.png" width="50"/> | Centre | Libre | [ASS_PT_RACCORDEMENT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/ASS_PT_RACCORDEMENT.svg) |
 
 # Point de branchement
 Point de jonction entre la conduite de branchement et la conduite de collecte ou de transport  
@@ -157,7 +157,7 @@ Placée sur les points hauts du réseau, assure l'évacuation de l'air contenu d
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
 | **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_VENTOUSE.png" width="50"/> | Centre | Libre | [ASS_VENTOUSE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/ASS_VENTOUSE.svg) |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_VENTOUSE.png" width="50"/> | Centre | Libre | [ASS_CLAPET](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/ASS_VENTOUSE.svg) |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/ASS_VENTOUSE.png" width="50"/> | Centre | Libre | [ASS_VENTOUSE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/ASS_VENTOUSE.svg) |
 
 # Déversoir d'orage
 Ouvrage permettant le rejet direct d'une partie des effluents au milieu naturel lorsque le débit à l'amont dépasse une certaine valeur (Encyclopédie de l'hydrologie urbaine et de l'assainissement).
@@ -225,4 +225,3 @@ Chaussée, voie, parking, terrains de sports…
 | **ENS** | - | - | - | - | - |
 | **EXP** | ![surface](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/drainante_surface.svg" width="50"/> | NA | NA | [ASS_SURFACE_DRAINANTE](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/drainante_surface.svg) |
 | **TRVX** | ![surface](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/drainante_surface.svg" width="50"/> | NA | NA | [ASS_SURFACE_DRAINANTE](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/drainante_surface.svg) |
-
