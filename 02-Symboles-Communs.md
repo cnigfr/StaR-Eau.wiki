@@ -23,7 +23,7 @@ Appareil de mesure du cumul des précipitations atmosphériques atteignant le so
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
-| **ENS** | - | - | - | - | - |
+| **ENS** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/EAU_PLUVIOMETRE.png" width="50"/> | Centre | Libre | [EAU_PLUVIOMETRE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/EAU_PLUVIOMETRE.svg) |
 | **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/EAU_PLUVIOMETRE.png" width="50"/> | Centre | Libre | [EAU_PLUVIOMETRE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/EAU_PLUVIOMETRE.svg) |
 | **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/PNG/EAU_PLUVIOMETRE.png" width="50"/> | Centre | Libre | [EAU_PLUVIOMETRE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/assainissement/svg/EAU_PLUVIOMETRE.svg) |
 
