@@ -1,4 +1,4 @@
-# Conduite
+# Conduite de collecte ou de transport
 ASS : Ouvrage souterrain d’écoulement des eaux en domaine public
 
 AEP : Assemblage de tuyaux et de leurs pièces de raccord, intégré dans le domaine public de la collectivité. Concerne tous les réseaux : de distribution et de transfert / adduction (Guide de gestion patrimoniale Onema / ASTEE)
@@ -8,6 +8,34 @@ AEP : Assemblage de tuyaux et de leurs pièces de raccord, intégré dans le dom
 | **ENS** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/conduite.svg" width="50"/>  | NA | NA |  |
 | **EXP** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/conduite.svg" width="50"/> | NA | NA |  |
 | **TRVX** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/conduite.svg" width="50"/> | NA | NA |  |
+
+# Conduite de réseau privé
+Ouvrage souterrain d’écoulement des eaux, non intégré dans le domaine public de la collectivité. Guide de gestion patrimoniale Onema / ASTEE.
+
+| Echelle | Type | symbole | point insertion | orienté | nom fichier |
+|:-------------:|:----|--------|:--------:|:--------:|--------|
+| **ENS** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/conduite_prive.svg" width="50"/>  | NA | NA |  |
+| **EXP** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/conduite_prive.svg" width="50"/> | NA | NA |  |
+| **TRVX** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/conduite_prive.svg" width="50"/> | NA | NA |  |
+
+# Conduite abandonnée
+Ouvrage souterrain d’écoulement des eaux, n’étant plus en service, toujours intégré au domaine public de la collectivité. Guide de gestion patrimoniale Onema / ASTEE.
+
+| Echelle | Type | symbole | point insertion | orienté | nom fichier |
+|:-------------:|:----|--------|:--------:|:--------:|--------|
+| **ENS** |  - | - | - | - | - |
+| **EXP** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/abandonne_nb.svg" width="50"/> | NA | NA |  |
+| **TRVX** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/abandonne_nb.svg" width="50"/> | NA | NA |  |
+
+# Fourreau
+Elément de protection souterrain (gaine) enveloppant les canalisations à certains endroit
+Composant EAU et ASS. Représente le diamètre extérieur du fourreau.
+
+| Echelle | Type | symbole | point insertion | orienté | nom fichier |
+|:-------------:|:----|--------|:--------:|:--------:|--------|
+| **ENS** |  - | - | - | - | - |
+| **EXP** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/fourreau_nb.svg" width="50"/> | NA | NA |  |
+| **TRVX** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/fourreau_nb.svg" width="50"/> | NA | NA |  |
 
 # Armoire électrique / télécommunication
 Armoire regroupant différents systèmes participant à la distribution d’une installation électrique ou aux liaisons de communication. Se référer aux standards de représentation des réseaux électriques / télécoms pour les câbles associés.
