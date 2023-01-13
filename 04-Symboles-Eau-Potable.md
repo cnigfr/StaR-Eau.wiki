@@ -85,8 +85,8 @@ Ouvrage enterré comportant le point de comptage
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/AEP_REGARDbrcht.png" width="50"/> | centre | non | |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/AEP_REGARDbrcht.png" width="50"/> | centre | non |  |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/AEP_REGARDbrcht.png" width="30"/> | centre | non | |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/AEP_REGARDbrcht.png" width="30"/> | centre | non |  |
 
 # Regard de façade
 Ouvrage non enterré comportant le point de comptage
@@ -121,8 +121,8 @@ Elément mobile permettant de laisser libre ou d’empêcher le passage de l’e
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_VANNE_RESEAU.png" width="50"/> | centre | sens cana | [AEP_VANNE_RESEAU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_VANNE_RESEAU.svg) |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_VENTOUSE.png" width="50"/> | centre | sens cana | [AEP_VANNE_RESEAU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_VANNE_RESEAU.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_VANNES_RESEAU.png" width="50"/> | centre | sens cana | [AEP_VANNES_RESEAU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_VANNES_RESEAU.svg) |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_VANNES_RESEAU.png" width="50"/> | centre | sens cana | [AEP_VANNES_RESEAU](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_VANNES_RESEAU.svg) |
 
 # Régulateur de pression
 Organe permettant de réduire ou stabiliser une pression
@@ -139,8 +139,8 @@ Organe permettant de réduire ou stabiliser un débit. Cahier OIEau
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_REGULATEUR_DEBIT.png" width="50"/> | centre | sens cana | [AEP_REGULATEUR_DEBIT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_REGULATEUR_DEBIT.svg) |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_REGULATEUR_DEBIT.png" width="50"/> | centre | sens cana | [AEP_REGULATEUR_DEBIT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_REGULATEUR_DEBIT.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_REGULATEUR_DEBIT_PRESSION.png" width="50"/> | centre | sens cana | [AEP_REGULATEUR_DEBIT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_REGULATEUR_DEBIT_PRESSION.svg) |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_REGULATEUR_DEBIT_PRESSION.png" width="50"/> | centre | sens cana | [AEP_REGULATEUR_DEBIT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_REGULATEUR_DEBIT_PRESSION.svg) |
 
 # Clapet anti-retour
 Organe n’autorisant le passage de l’eau que dans un seul sens. Le trait plein représente le sens dans lequel l'eau ne peut pas passer. Cahier OIEau
@@ -157,8 +157,8 @@ Plaque permettant d’obstruer une canalisation.
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_PLAQUE_PLEINE.png" width="50"/> | centre | perpendiculaire sens cana | [AEP_CLAPET](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_PLAQUE_PLEIN.svg) |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_PLAQUE_PLEIN.png" width="50"/> | centre | perpendiculaire sens cana | [AEP_CLAPET](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_PLAQUE_PLEIN.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_PLAQUE_PLEINE.png" width="50"/> | centre | perpendiculaire sens cana | [AEP_PLAQUE_PLEINE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_PLAQUE_PLEIN.svg) |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_PLAQUE_PLEINE.png" width="50"/> | centre | perpendiculaire sens cana | [AEP_PLAQUE_PLEINE](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_PLAQUE_PLEIN.svg) |
 
 # Poteau Incendie
 Prise pour usage d’incendie en forme de colonne en saillie par rapport au niveau du sol, prévue essentiellement pour l’alimentation d’eau pour la lutte contre l’incendie et qui peut aussi être utilisée pour le service public de l’eau. NF EN 14384
@@ -247,8 +247,8 @@ Prise en charge permettant un prélèvement pour mesure / analyse.
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/EAU_POINT_PRELEVEMENT.png" width="50"/> | centre | non | [EAU_POINT_PRELEVEMENT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/EAU_POINT_PRELEVEMENT.svg) |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/EAU_POINT_PRELEVEMENT.png" width="50"/> | centre | non | [EAU_POINT_PRELEVEMENT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/EAU_POINT_PRELEVEMENT.svg) |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_POINT_PRELEVEMENT.png" width="50"/> | centre | non | [AEP_POINT_PRELEVEMENT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_POINT_PRELEVEMENT.svg) |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_POINT_PRELEVEMENT.png" width="50"/> | centre | non | [AEP_POINT_PRELEVEMENT](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_POINT_PRELEVEMENT.svg) |
 
 # Compteur de sectorisation / débitmètre
 Capteur permettant la mesure de débit / volume sur canalisation d’adduction / distribution.
@@ -275,7 +275,7 @@ Capteur permettant de détecter les fuites.
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
 | **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_COMPTEUR_DETECTEUR.png" width="50"/> | centre | non | [AEP_COMPTEUR_DETECTEUR](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_COMPTEUR_DETECTEUR.svg) |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_COMPTEUR_BRANCHEMENT.png" width="50"/> | centre | non | [AEP_COMPTEUR_DETECTEUR](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_COMPTEUR_DETECTEUR.svg) |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/PNG/AEP_COMPTEUR_DETECTEUR.png" width="50"/> | centre | non | [AEP_COMPTEUR_DETECTEUR](https://github.com/cnigfr/Reseaux-eaux/blob/main/collections/eau_potable/svg_nb/AEP_COMPTEUR_DETECTEUR.svg) |
 
 # Système de protection cathodique
 Ensemble des composants associés à la fourniture d’une protection externe contre la corrosion et à sa surveillance. NF EN 12954.
