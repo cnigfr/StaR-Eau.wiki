@@ -1,6 +1,15 @@
 # Bienvenue
 
-Symbologie SIG Eau / Assainissement du groupe de travail Standards SIG de l'Astee (Association Scientifique et Technique pour l'Eau et l'assainissement) est mis à disposition selon les termes de la licence _Creative Commons Attribution 4.0 International_.
+Dans la documentation du travail du groupe Réseaux-Eau du Standards SIG de l'Astee (Association Scientifique et Technique pour l'Eau et l'assainissement) est mis à disposition selon les termes de la licence _Creative Commons Attribution 4.0 International_.
+Sous le haut patronnage du CNIG, de l'OFB...
+
+Cette documentation se découpe en 2 parties :
+
+## Modèle de données StaR-Eau
+
+Travail en cours
+
+## Symbologie des réseaux d'eau et d'assainissement
 
 1. [Légende des tableaux](01-Légende-des-tableaux)
 1. [Symboles communs](02-Symboles-Communs)
