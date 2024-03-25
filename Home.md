@@ -7,7 +7,7 @@ Sous le haut patronnage du CNIG, de l'OFB...
 Cette documentation se découpe en 2 parties :
 
 ***
-## [Modèle de données StaR-Eau](accueil_modele)
+## [Modèle de données StaR-Eau](accueil-modele)
 
 Travail en cours
 
