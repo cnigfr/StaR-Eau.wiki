@@ -1,6 +1,6 @@
 # Modèle StaR-Eau
 
-# [Symbologie StaR-Eau](https://github.com/cnigfr/Reseaux-eaux/wiki/symbologie/accueil)
+# [Symbologie StaR-Eau](accueil_symbo)
 1. [Légende des tableaux](01-Légende-des-tableaux)
 1. [Symboles communs](02-Symboles-Communs)
 1. [Symboles Assainissement](03-Symboles-Assainissement)
