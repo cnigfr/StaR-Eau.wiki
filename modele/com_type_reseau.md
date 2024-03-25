@@ -1,7 +1,7 @@
-| a      | b                | c                |
-| ------ | ---------------- | ---------------- |
+| code      | valeur                | description                |
+| --- | --- | --- |
 | AEP    | Eau potable      | Eau potable      |
 | ASSAEP | Eaux pluviales   | Eaux pluviales   |
-| ASSAEU | Eaux usÃ©es      | Eaux usÃ©es      |
-| ASSARU | RÃ©seau unitaire | RÃ©seau unitaire |
+| ASSAEU | Eaux usées      | Eaux usées      |
+| ASSARU | Réseau unitaire | Réseau unitaire |
 | INCE   | incendie         | incendie         |
