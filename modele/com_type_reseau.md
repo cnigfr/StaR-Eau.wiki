@@ -1,5 +1,5 @@
-| code      | valeur                | description                |
-| --- | --- | --- |
+| **code **     | **valeur**                | **description**                |
+| --- | ----------- | ----------------- |
 | AEP    | Eau potable      | Eau potable      |
 | ASSAEP | Eaux pluviales   | Eaux pluviales   |
 | ASSAEU | Eaux usées      | Eaux usées      |
