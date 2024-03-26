@@ -1,6 +1,6 @@
 # [Modèle StaR-Eau](accueil-modele)
 
-# [Symbologie StaR-Eau](accueil_symbo)
+# [Symbologie StaR-Eau](accueil-symbologie)
 1. [Légende des tableaux](01-Légende-des-tableaux)
 1. [Symboles communs](02-Symboles-Communs)
 1. [Symboles Assainissement](03-Symboles-Assainissement)
