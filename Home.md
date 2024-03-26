@@ -9,7 +9,8 @@ Cette documentation se découpe en 2 parties :
 ***
 ## [Modèle de données StaR-Eau](accueil-modele)
 
-Travail en cours
+[Modele](mcd-modele)
+
 
 ***
 ## [Symbologie des réseaux d'eau et d'assainissement](accueil-symbologie)
