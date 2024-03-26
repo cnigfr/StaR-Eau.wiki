@@ -7,9 +7,9 @@ Nom de la colonne et sa description / contenu
    * **TRVX** (Travaux)  - Représentation des objets à très grande échelle **(<1/500)**
    * **Réponse DT/DICT** - Géostandard StaR-DT (v0.4) Représentation des objets prévu dans le cadre du géostandard StaR-DT pour les réponses aux DT-DICT
 * **Type objet** - Type de représentation des objets
-    * Point : ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/point-svgrepo-com.svg)
-    * Ligne : ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polyline-pt-svgrepo-com.svg)
-    * Surface : ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documents_Symbologie_RAEPA/image_documentation/polygon-pt-svgrepo-com.svg)
+    * Point : ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/point-svgrepo-com.svg)
+    * Ligne : ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polyline-pt-svgrepo-com.svg)
+    * Surface : ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polygon-pt-svgrepo-com.svg)
 * **Symbole** - Représentation des objets à l'échelle indiquée
 * **Pt d'insertion** : Point d'insertion des objets ponctuels
 * **Orientation** : Orientation des objets ponctuels (degré entre 0° et 180° ou entre -90° et 90° selon logiciels de SIG)
