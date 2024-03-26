@@ -6,6 +6,8 @@
 | ASSARU | Réseau unitaire | Réseau unitaire |
 | INCE   | incendie         | incendie         |
 
+# ass_piece_reseau
+
 | `code` | `valeur` | `description` |
 | :--- | :--- | :--- |
 | pp | Plaque pleine | plaque pleine de fermeture à une extrémité de conduite |
