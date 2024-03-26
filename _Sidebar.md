@@ -2,6 +2,11 @@
 
 # [Modèle StaR-Eau](accueil-modele)
 
+* [tables principales (mères)](tables-principales)
+* [tables communes](tables-communes)
+* [tables assainissement](tables-assainissement)
+* [tables eau potable](tables-eau-potable)
+
 * [listes communes](listes-communes)
 * [listes assainissement](listes-assainissement)
 * [listes eau potable](listes-eau-potable)
