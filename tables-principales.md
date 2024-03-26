@@ -1,0 +1,32 @@
+
+`table modele`
+
+# aep_traitement
+**aep traitement** : Ensemble des installations chargées de traiter les eaux brutes avant potabilisation et distribution.
+
+Attributs | Alias de l'attribut | Définition | Type de valeurs | Valeurs possibles | Autorise les valeurs nulles | Nom RAEPA | Réglementaire | Commentaires
+-- | -- | -- | -- | -- | -- | -- | -- | --
+id_aep_traitement | Identifiant traitement | Clé primaire | Texte |   | Non | Non |   | Code unique donné à l'ouvrage, distinct de l'identifiant informatique
+nom_usuel | Nom traitement | Nom d'usage de la station de traitement | Texte |   | Non | Non |   | Nom littéral
+adresse_traitement | Adresse traitement | Adresse de la station de traitement | Texte |   | Oui | Non |   |  
+debit_ref | Débit référence (m3/j) | Débit de référénce en M3/jour | Numérique |   | Oui | Non |   |  
+capacite | Capacité traitement (m3/j) | Capacité de traitement en M3/jour | Numérique |   | Oui | Non |   |  
+fonction_traitement | Fonction traitement | Fonction : usine, pré-traitement, post-traitement (re-chloration) | Texte | aep_fonction_traitement | Non | Non |   |  
+type_desinfection | Type désinfection | Type de désinfection : UV, chlore gazeux, chlore liquide ... | Texte | aep_type_desinfection | Non | Non |   |  
+telegestion |   | Télégestion / télésurveillance : Oui/non | texte | com_oui_non | Non | Non |   |  
+
+
+# canalisation
+
+
+Attributs | Alias de l'attribut | Définition | Type de valeurs | Valeurs possibles | Autorise les valeurs nulles | Nom RAEPA | Réglementaire | Commentaires
+-- | -- | -- | -- | -- | -- | -- | -- | --
+id_canalisation | Identifiant canalisation |   | Texte |   | Non | Oui |   |  
+materiau | Materiau de la canalisation |   | Texte | com_materiau | Non | Oui |   | matériau de la conduite. voir pour définir familles de matériaux pour simplifier (voir Gd Lyon)
+revetement_interieur | Revêtement intérieur de la canalisation | Gaine PETPeinture intérieure EpoxyGaine feutre EpoxyGaine feutre VinylestherGaine feutre PolyuréthaneGaine feutre PolyestherGaine fibre de verre EpoxyGaine fibre de verre VinylestherGaine fibre de verre PolyestherGaine fibre de verre PolyuréthaneProjection EpoxyProjection BétonPeinture intérieure Polyuréthane | Texte | com_revetement interieur | Non | Non |   | matériau de revêtement intérieur en cas de réhab
+diametre_equivalent | Diamètre équivalent | Diamètre équivalent notamment pour les sections non circulaires | Numérique |   | Oui | Oui |   | Diamètre en équivalence hydraulique
+raison_pose | Raison pose | Raison de la pose : Création/Renouvellement/Réhabilitation. Indicateur P 253.2 : linéaire renouvelé (y compris rehab structurante) / linéaire total | Texte | com_raison_pose | Non | Non | Oui | Création : pose d’éléments neufs où il n’en existaient pas (extension réseau, création ouvrage neuf…)Renouvellement ou remplacement : pose d’un élément en lieu et place d’un ancien élément alors abandonnéRéhabilitation : remise en état d’un élément existant sans dépose de celui-ci
+type_pose | Type pose | Liste de valeurs : tranchée ouverte/fonçage/forage dirigé/ ... | Texte | com_type_pose | Non | Non |   | Tranchée ouverte pose en fouille ouverteFusée pneumatique marteau pneumatique frappe à l’intérieur d’un cylindre creux et le fait avancer,Tunnelier (micro) abattage du terrain est réalisé en tête, par un microtunnelier derrière lequel sont assemblé les tubes qui constituent le tunnelFonçage-Forage dirigé train de tubes creux est enfoncé dans le sol à l’aide d’un “marteau pneumatique” (ou de vérins)Direct pipe (pousse-tube) tube acier est poussé dans lequel une tarière assure l’excavation et une vis sans fin l’évacuation des délaisÉclatement éclateur est soit tiré soit poussé et peut être précédé d’un outil de coupe adapté pour certains matériauxTirage (Extraction) extraction par traction consiste à introduire un câble dans la conduite jusqu’à une tête de tirage sur laquelle est arrimée la nouvelle conduiteTirage (Découpe) Un outil de coupe est tiré par un câble dans l’ancien branchement et est suivi de la nouvelle canalisationTubage continu Introduction d’une nouvelle conduite sans joint dans l’ancienne qui sert de fourreauTubage court Tubage réalisé à l’aide de tuyaux courts assemblés un à un pendant l’insertionEnroulement hélicoïdal Tubage avec une bande profilée enroulée en spirale pour former un tuyau continu après installation.Chemisage continu Tubage réalisé avec une chemise souple imprégnée d’une résine thermodurcissable produisant un tuyau après polymérisation de la résine.Chemisage partiel Tubage réalisé avec une chemise souple imprégnée d’une résine thermodurcissable produisant un tuyau après polymérisation de la résine.Injection Résine Colmatage d’une fuite au niveau d’une fissure, d’un assemblage ou d’un branchement par injection de résine ou de coulis, avec ou sans l’aide d’un manchon.Injection Coulis Tubage obtenu par injection de coulis de ciment structurant dans l’espace annulaire d’un coffrage plastique interne définitivement ancré au coulis.Réparation directe Application manuelle par un humain d’un matériau hydraulique ou polymère, avec ou sans renfort, directement sur le surface interne du collecteur d’accueil et/ou d’un regard de visiteRéparation par robot (fraisage-talochage) Application manuelle ou mécanique (à l’aide d’un robot, par exemple) d’un matériau hydraulique ou polymère, avec ou sans renfort, directement sur le surface interne du collecteur d’accueil et/ou d’un regard de visiteRevêtement projeté Application manuelle ou mécanique (à l’aide d’un robot, par exemple) d’un matériau hydraulique ou polymère, avec ou sans renfort, directement sur le surface interne du collecteur d’accueil et/ou d’un regard de visite
+mode_circulation | Mode circulation | Au sens du régime d'écoulement : gravitaire, sous pression, sous vide | Texte | com_mode_circulation | Non | Oui |   | Dans le RAEPA : gravitaire, forcé, sous vide
+longueur_terrain | Longueur terrain | Longueur mesurée et saisie de la cana (ce n'est pas la longueur calculée du SIG) | Numérique |   | Oui | Oui |   | Longueur mesurée et saisie de la cana (ce n'est pas la longueur calculée du SIG)
+fictif | Canalisation fictive |   | Booléen |   | Non |   |   |  
