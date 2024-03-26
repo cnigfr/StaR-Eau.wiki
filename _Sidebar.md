@@ -1,9 +1,15 @@
-# [Retour à l'accueil](https://github.com/cnigfr/Reseaux-eaux/wiki)
+**[Retour à l'accueil](https://github.com/cnigfr/Reseaux-eaux/wiki)**
 
 # [Modèle StaR-Eau](accueil-modele)
 
+* [listes communes](listes-communes)
+* [listes assainissement](listes-assainissement)
+* [listes eau potable](listes-eau-potable)
+
+---
 # [Symbologie StaR-Eau](accueil-symbologie)
-1. [Légende des tableaux](01-Légende-des-tableaux)
-1. [Symboles communs](02-Symboles-Communs)
-1. [Symboles Assainissement](03-Symboles-Assainissement)
-1. [Symboles Eau Potable](04-Symboles-Eau-Potable)
+
+* [Légende des tableaux](01-Légende-des-tableaux)
+* [Symboles communs](02-Symboles-Communs)
+* [Symboles Assainissement](03-Symboles-Assainissement)
+* [Symboles Eau Potable](04-Symboles-Eau-Potable)
