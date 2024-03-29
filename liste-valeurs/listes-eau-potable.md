@@ -8,3 +8,7 @@
 | raccord | raccord | connexion entre plusieurs conduites |
 | te | té | raccord à angle droit entre trois conduites |
 | bouchon | bouchon | pièce permettant la fermeture définitive de la conduite |
+
+Standard StaR-Eau/listes valeurs/aep_fonction_canalisation.csv
+
+Standard StaR-Eau/listes valeurs/aep_fonction_branchement.csv
