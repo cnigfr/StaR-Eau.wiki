@@ -85,8 +85,8 @@ Ouvrage enterré comportant le point de comptage
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
-| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/AEP_REGARDbrcht.png" width="30"/> | centre | non | |
-| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/AEP_REGARDbrcht.png" width="30"/> | centre | non |  |
+| **EXP** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/symbole/AEP_REGARDbrcht.png" width="30"/> | centre | non | |
+| **TRVX** | ![point](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/point-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/symbole/AEP_REGARDbrcht.png" width="30"/> | centre | non |  |
 
 # Regard de façade
 Ouvrage non enterré comportant le point de comptage

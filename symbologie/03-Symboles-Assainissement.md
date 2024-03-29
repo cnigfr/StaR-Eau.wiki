@@ -213,9 +213,9 @@ Noue : Fossé large, peu profond, souvent enherbé, susceptible de stocker des e
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----|--------|:--------:|:--------:|--------|
-| **ENS** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/fossenb.svg" width="50"/>  | NA | NA |  |
-| **EXP** | ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/fosse_noue_surface.svg" width="50"/> | NA | NA |  |
-| **TRVX** | ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/fosse_noue_surface.svg" width="50"/> | NA | NA |  |
+| **ENS** | ![ligne](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/symbole/fossenb.svg" width="50"/>  | NA | NA |  |
+| **EXP** | ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/symbole/fosse_noue_surface.svg" width="50"/> | NA | NA |  |
+| **TRVX** | ![polygone](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/symbole/fosse_noue_surface.svg" width="50"/> | NA | NA |  |
 
 # surface drainante
 Chaussée, voie, parking, terrains de sports…
@@ -223,5 +223,5 @@ Chaussée, voie, parking, terrains de sports…
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----:|:--------:|:--------:|:--------:|--------|
 | **ENS** | - | - | - | - | - |
-| **EXP** | ![surface](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/drainante_surface.svg" width="50"/> | NA | NA | [ASS_SURFACE_DRAINANTE](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/drainante_surface.svg) |
-| **TRVX** | ![surface](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/drainante_surface.svg" width="50"/> | NA | NA | [ASS_SURFACE_DRAINANTE](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/drainante_surface.svg) |
+| **EXP** | ![surface](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/symbole/drainante_surface.svg" width="50"/> | NA | NA | [ASS_SURFACE_DRAINANTE](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/symbole/drainante_surface.svg) |
+| **TRVX** | ![surface](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/polygon-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/symbole/drainante_surface.svg" width="50"/> | NA | NA | [ASS_SURFACE_DRAINANTE](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/symbole/drainante_surface.svg) |
