@@ -1,4 +1,3 @@
-# Liste des tables COM
 Cliquer sur les liens pour voir les tables
 
 ## [com_etat_service.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_etat_service.csv)
