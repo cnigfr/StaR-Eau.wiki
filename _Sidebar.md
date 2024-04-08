@@ -1,6 +1,8 @@
 **[Retour à l'accueil](https://github.com/cnigfr/Reseaux-eaux/wiki)**
 
 # [Modèle StaR-Eau](accueil-modele)
+## modèle
+* [vues](mcd-modele)
 ## tables
 * [tables principales (mères)](tables-principales)
 * [tables communes](tables-communes)
