@@ -4,7 +4,9 @@ Vous êtes dans la partie modèle de données du groupe de travail Standards SIG
 
 ## [Introduction](introduction-modele)
 
-## [modele](mcd-modele)
+## [modèle](accueil-modele)
+
+* [modèle](mcd-modele)
 
 ## [listes des tables](accueil-tables)
 
