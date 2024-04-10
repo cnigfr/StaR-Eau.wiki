@@ -3,6 +3,7 @@
 # [Modèle StaR-Eau](accueil-modele)
 ## modèle
 * [vues](mcd-modele)
+* [SchemaSpy](https://stareau.pasq.fr/index.html)
 ## tables
 * [tables principales (mères)](tables-principales)
 * [tables communes](tables-communes)

@@ -11,7 +11,8 @@ Cette documentation se découpe en 2 parties :
 ***
 ## [Modèle de données StaR-Eau](accueil-modele)
 
-[Modele](mcd-modele)
+* [Modele](mcd-modele)
+* voir le modèle avec SchemaSpy : [Schema](https://stareau.pasq.fr/index.html)
 
 ## tables
 * [tables principales (mères)](tables-principales)
