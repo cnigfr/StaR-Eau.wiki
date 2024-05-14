@@ -1,1 +1,1 @@
-Ce livrable est mis à disposition par l’[ASTEE](https://www.astee.org/) sous licence [Creative Commons Attribution 4.0 (CC-BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.fr)
+Ce livrable est mis à disposition par l’[ASTEE](https://www.astee.org/) sous licence [LICENCE OUVERTE 2.0/OPEN LICENCE 2.0](https://github.com/etalab/licence-ouverte/blob/master/LO.md#licence-ouverte-20open-licence-20)
