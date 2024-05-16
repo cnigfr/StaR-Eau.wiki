@@ -14,12 +14,7 @@ Cette documentation se découpe en 2 parties :
 * [Modele](mcd-modele)
 * voir le modèle avec SchemaSpy : [Schema](https://stareau.pasq.fr/index.html)
 
-## tables
-* [tables principales (mères)](tables-principales)
-* [tables communes](tables-communes)
-* [tables assainissement](tables-assainissement)
-* [tables eau potable](tables-eau-potable)
-## valeurs
+## Valeurs et Aide à la saisie
 * [listes communes](listes-communes)
 * [listes assainissement](listes-assainissement)
 * [listes eau potable](listes-eau-potable)
