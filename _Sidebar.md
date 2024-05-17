@@ -7,6 +7,8 @@
 ## tables
 * [tables principales (mères)](tables-principales)
 * [tables communes](tables-communes)
+  * [Gestion des dimensions](https://github.com/cnigfr/Reseaux-eaux/wiki/Tables-communes#table-dimension)
+  * [Gestion des dates](https://github.com/cnigfr/Reseaux-eaux/wiki/Tables-communes#gestion-des-dates)
 * [tables assainissement](tables-assainissement)
 * [tables eau potable](tables-eau-potable)
 ## valeurs
