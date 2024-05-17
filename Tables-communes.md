@@ -11,3 +11,6 @@ les unités s'appliquent pour les 6 champs de dimension, exemple : si vous indiq
 ## exemple de prise de dimension
 
 ![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/prise_dimension_canalisation.png)
+
+# Gestion des dates
+![gestion des dates](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/gestion%20des%20dates.png)
