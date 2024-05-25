@@ -5,12 +5,16 @@ les formes sont
 
 ![forme](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/com_forme.png)
 
-## unité
+## unité ([com_unite.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_unite.csv))
 les unités s'appliquent pour les 6 champs de dimension, exemple : si vous indiquez 'mm' toutes les dimensions doivent être en mm
 
 ## exemple de prise de dimension
 
+Ceci est proposé à titre d'exemple
 ![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/prise_dimension_canalisation.png)
+![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/dimension_regards_rond.png)
+
+---
 
 # Gestion des dates
 ![gestion des dates](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/gestion%20des%20dates.png)
