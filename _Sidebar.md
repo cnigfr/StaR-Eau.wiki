@@ -11,10 +11,6 @@
   * [Gestion des dates](https://github.com/cnigfr/Reseaux-eaux/wiki/Tables-communes#gestion-des-dates)
 * [tables assainissement](tables-assainissement)
 * [tables eau potable](tables-eau-potable)
-## valeurs
-* [listes communes](listes-communes)
-* [listes assainissement](listes-assainissement)
-* [listes eau potable](listes-eau-potable)
 
 ---
 # [Symbologie StaR-Eau](accueil-symbologie)
