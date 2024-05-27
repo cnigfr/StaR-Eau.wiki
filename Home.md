@@ -21,6 +21,7 @@ Cette documentation se découpe en 2 parties :
   * [Gestion des dimensions](https://github.com/cnigfr/Reseaux-eaux/wiki/Tables-communes#table-dimension)
   * [Gestion des dates](https://github.com/cnigfr/Reseaux-eaux/wiki/Tables-communes#gestion-des-dates)
 * [tables assainissement](tables-assainissement)
+  * [ass_exutoire](ass_exutoire)
 * [tables eau potable](tables-eau-potable)
 
 ***
