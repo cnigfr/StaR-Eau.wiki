@@ -9,18 +9,22 @@ En partenariat avec CNIG, de l'OFB...
 Cette documentation se découpe en 2 parties :
 
 ***
-## [Modèle de données StaR-Eau](accueil-modele)
+# [Modèle de données StaR-Eau](accueil-modele)
 
 * [Modele](mcd-modele)
 * voir le modèle avec SchemaSpy : [Schema](https://stareau.pasq.fr/index.html)
 
-## Valeurs et Aide à la saisie
-* [listes communes](listes-communes)
-* [listes assainissement](listes-assainissement)
-* [listes eau potable](listes-eau-potable)
+***
+# Aide à la saisie
+* [tables principales (mères)](tables-principales)
+* [tables communes](tables-communes)
+  * [Gestion des dimensions](https://github.com/cnigfr/Reseaux-eaux/wiki/Tables-communes#table-dimension)
+  * [Gestion des dates](https://github.com/cnigfr/Reseaux-eaux/wiki/Tables-communes#gestion-des-dates)
+* [tables assainissement](tables-assainissement)
+* [tables eau potable](tables-eau-potable)
 
 ***
-## [Symbologie des réseaux d'eau et d'assainissement](accueil-symbologie)
+# [Symbologie des réseaux d'eau et d'assainissement](accueil-symbologie)
 
 *  [Légende des tableaux](01-Légende-des-tableaux)
 *  [Symboles communs](02-Symboles-Communs)
