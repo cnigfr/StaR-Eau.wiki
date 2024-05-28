@@ -1,20 +1,10 @@
-# Gestion des dimensions
+# Affleurants
+ Les tables sont identiques pour AEP et ASS
 
-## Forme ([com_forme.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_forme.csv))
-les formes sont
+Les affleurants sont à lier au PCRS, si possible. Cette table répond à la problèmatique du palcement de affleurants au dessus des ouvrages.
 
-![forme](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/com_forme.png)
+En assainissement, le tampon d'un regard est rarement à la vertical du noeud de réseau. Ceci implique pour les ouvrages importants entre le tracé du réseau et les affleurants, notamment pour le classement en classe de précision A.
 
-## unité ([com_unite.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_unite.csv))
-les unités s'appliquent pour les 6 champs de dimension, exemple : si vous indiquez 'mm' toutes les dimensions doivent être en mm
+![regard non axial](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/regard_non_axial.png)
 
-## exemple de prise de dimension
-
-Ceci est proposé à titre d'exemple
-![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/prise_dimension_canalisation.png)
-![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/dimension_regards_rond.png)
-
----
-
-# Gestion des dates
-![gestion des dates](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/gestion%20des%20dates.png)
+Idem en eau potable.
