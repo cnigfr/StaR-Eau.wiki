@@ -16,8 +16,18 @@ Cette documentation se découpe en 2 parties :
 
 ***
 # Aide à la saisie
-* [tables principales (mères)](tables-principales)
-* [tables communes](tables-communes)
+## [tables principales (mères)](tables-principales)
+* [Champs fictif](#champs-fictif)
+* [Gestion des dimensions](#gestion-des-dimensions)
+    * [Forme ([com_forme.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_forme.csv))](#forme-([com_forme.csv](https//github.com/cnigfr/reseaux-eaux/blob/main/standard%20star-eau/listes%20valeurs/liste_complete/com_forme.csv)))
+    * [unité ([com_unite.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_unite.csv))](#unité-([com_unite.csv](https//github.com/cnigfr/reseaux-eaux/blob/main/standard%20star-eau/listes%20valeurs/liste_complete/com_unite.csv)))
+    * [exemple de prise de dimension](#exemple-de-prise-de-dimension)
+* [Gestion des dates](#gestion-des-dates)
+* [localisation](#localisation)
+* [Maitre d'ouvrage, exploitant et entreprise](#maitre-d'ouvrage,-exploitant-et-entreprise)
+* [Origine création ou mise à jour](#origine-création-ou-mise-à-jour)
+
+## [tables communes](tables-communes)
   * [Gestion des dimensions](https://github.com/cnigfr/Reseaux-eaux/wiki/Tables-communes#table-dimension)
   * [Gestion des dates](https://github.com/cnigfr/Reseaux-eaux/wiki/Tables-communes#gestion-des-dates)
 * [tables assainissement](tables-assainissement)

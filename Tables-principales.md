@@ -3,6 +3,18 @@ Quelques conseils ou iade à la saisie pour les données générales des champs 
 > [!CAUTION]
 > les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
 
+* [Champs fictif](#champs-fictif)
+* [Gestion des dimensions](#gestion-des-dimensions)
+    * [Forme ([com_forme.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_forme.csv))](#forme-([com_forme.csv](https//github.com/cnigfr/reseaux-eaux/blob/main/standard%20star-eau/listes%20valeurs/liste_complete/com_forme.csv)))
+    * [unité ([com_unite.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_unite.csv))](#unité-([com_unite.csv](https//github.com/cnigfr/reseaux-eaux/blob/main/standard%20star-eau/listes%20valeurs/liste_complete/com_unite.csv)))
+    * [exemple de prise de dimension](#exemple-de-prise-de-dimension)
+* [Gestion des dates](#gestion-des-dates)
+* [localisation](#localisation)
+* [Maitre d'ouvrage, exploitant et entreprise](#maitre-d'ouvrage,-exploitant-et-entreprise)
+* [Origine création ou mise à jour](#origine-création-ou-mise-à-jour)
+
+<!-- table of contents created by Adrian Bonnet, see https://Relex12.github.io/Markdown-Table-of-Contents for more -->
+
 ---
 # Champs fictif
 Ce champs présent dans toutes les tables permet d'établir si l'élèment est fictif ou virtuel. Cela peut êtrele cas pour un cheminement complexe de canalisation dans une installation, mais dont la représentation est symbolique et permet la continuité hydraulique.
