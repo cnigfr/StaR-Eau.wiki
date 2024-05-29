@@ -19,7 +19,7 @@
 * [Origine création ou mise à jour](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#origine-création-ou-mise-à-jour)
 
 ## [tables communes](tables-communes)
-* [affleurant](affleurants)
+* [affleurant](affleurant)
 
 ## [tables assainissement](tables-assainissement)
 * [ass_exutoire](ass_exutoire)
