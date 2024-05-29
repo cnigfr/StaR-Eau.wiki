@@ -17,6 +17,9 @@ Cette documentation se découpe en 2 parties :
 ***
 # Aide à la saisie
 
+> [!CAUTION]
+> les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
+
 ## [tables principales (mères)](tables-principales)
 * [Champs fictif](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#champs-fictif)
 * [Gestion des dimensions](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#gestion-des-dimensions)
