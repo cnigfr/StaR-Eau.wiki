@@ -1,34 +1,8 @@
-Quelques conseils ou iade à la saisie pour les données générales des champs communs à toutes les tables.
+`principale` `Table donnee_generale`
 
 > [!CAUTION]
 > les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
 
----
-# Champs fictif
-Ce champs présent dans toutes les tables permet d'établir si l'élèment est fictif ou virtuel. Cela peut êtrele cas pour un cheminement complexe de canalisation dans une installation, mais dont la représentation est symbolique et permet la continuité hydraulique.
-
----
-`Table dimension`
-
-# Gestion des dimensions
-
-## Forme ([com_forme.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_forme.csv))
-les formes sont
-
-![forme](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/com_forme.png)
-
-## unité ([com_unite.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_unite.csv))
-les unités s'appliquent pour les 6 champs de dimension, exemple : si vous indiquez 'mm' toutes les dimensions doivent être en mm
-
-## exemple de prise de dimension
-
-Ceci est proposé à titre d'exemple
-
-![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/prise_dimension_canalisation.png)
-![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/dimension_regards_rond.png)
-
----
-`Table donnee_generale`
 
 # Gestion des dates
 ![gestion des dates](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/gestion%20des%20dates.png)
@@ -52,7 +26,8 @@ La base est, de plus, téléchargeable pour constituer une liste de valeurs.
 
 ---
 # Origine création ou mise à jour
-Cette liste est en discussion
+
+__Cette liste est en discussion__
 Elle a été établit sur 2 critères : source de la donnée et méthode de collecte et suivant 3 critères : fiable, peu fiable, non fiable ou inexistant(e)
 
 code | valeurs | description | source | collecte

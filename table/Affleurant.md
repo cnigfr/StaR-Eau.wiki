@@ -1,4 +1,4 @@
-`table commune`
+`commun` `table affleurant`
 
 Les tables sont identiques pour AEP et ASS.
 

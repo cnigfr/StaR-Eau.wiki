@@ -1,3 +1,5 @@
+`ass` `table ass_exutoire`
+
 # Point de rejet dans le milieu récepteur
 
 ## destination ([ass_destination](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/ass_destination.csv))
