@@ -20,24 +20,7 @@ Cette documentation se découpe en 2 parties :
 > [!CAUTION]
 > les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
 
-## tables principales (mères)
-* [Champs fictif](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#champs-fictif)
-* [Gestion des dimensions](https://github.com/cnigfr/Reseaux-eaux/wiki/dimensions)
-    * [Forme](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#forme-com_formecsv)
-    * [unité](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#unit%C3%A9-com_unitecsv)
-    * [exemple de prise de dimension](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#exemple-de-prise-de-dimension)
-* [Gestion des dates](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#gestion-des-dates)
-* [localisation](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#localisation)
-* [Maitre d'ouvrage, exploitant et entreprise](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#maitre-douvrage-exploitant-et-entreprise)
-* [Origine création ou mise à jour](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#origine-création-ou-mise-à-jour)
-
-## tables communes
-* [affleurant](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-communes#affleurants)
-
-## tables assainissement
-* [ass_exutoire](ass_exutoire)
-
-## tables eau potable
+* [table des matières](table_matiere)
 
 ***
 # [Symbologie des réseaux d'eau et d'assainissement](accueil-symbologie)
