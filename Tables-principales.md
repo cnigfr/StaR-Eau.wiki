@@ -8,6 +8,8 @@ Quelques conseils ou iade à la saisie pour les données générales des champs 
 Ce champs présent dans toutes les tables permet d'établir si l'élèment est fictif ou virtuel. Cela peut êtrele cas pour un cheminement complexe de canalisation dans une installation, mais dont la représentation est symbolique et permet la continuité hydraulique.
 
 ---
+`Table dimension`
+
 # Gestion des dimensions
 
 ## Forme ([com_forme.csv](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_forme.csv))
@@ -26,6 +28,7 @@ Ceci est proposé à titre d'exemple
 ![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/dimension_regards_rond.png)
 
 ---
+`Table donnee_generale`
 
 # Gestion des dates
 ![gestion des dates](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/gestion%20des%20dates.png)

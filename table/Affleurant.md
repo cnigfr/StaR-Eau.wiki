@@ -1,4 +1,4 @@
-`Table communes`
+`table commune`
 
 Les tables sont identiques pour AEP et ASS.
 
@@ -17,7 +17,7 @@ Idem en eau potable.
 ### tampon
 ![tampon](https://tpdemain.com/wp-content/uploads/2023/02/d61ef44c-9936-42b6-90eb-1d9d1ab2b12d.jpeg)
 
-### bouche à clé 
+### bouche à clé
 ![bac](https://tpdemain.com/wp-content/uploads/2023/02/769a033d-b34c-481b-bc20-41e4d2dbfcf6.jpeg)
 
 ### engouffrement

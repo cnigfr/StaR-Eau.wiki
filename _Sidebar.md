@@ -7,9 +7,9 @@
 
 ## tables et aide à la saisie
 
-## [tables principales (mères)](tables-principales)
+## tables principales (mères)
 * [Champs fictif](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#champs-fictif)
-* [Gestion des dimensions](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#gestion-des-dimensions)
+* [Gestion des dimensions](https://github.com/cnigfr/Reseaux-eaux/wiki/dimensions)
     * [Forme](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#forme-com_formecsv)
     * [unité](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#unit%C3%A9-com_unitecsv)
     * [exemple de prise de dimension](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#exemple-de-prise-de-dimension)
@@ -18,12 +18,14 @@
 * [Maitre d'ouvrage, exploitant et entreprise](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#maitre-douvrage-exploitant-et-entreprise)
 * [Origine création ou mise à jour](https://github.com/cnigfr/Reseaux-eaux/wiki/tables-principales#origine-création-ou-mise-à-jour)
 
-## [tables communes](tables-communes)
+## tables communes
 * [affleurant](affleurant)
 
-## [tables assainissement](tables-assainissement)
+## tables assainissement
 * [ass_exutoire](ass_exutoire)
-## [tables eau potable](tables-eau-potable)
+
+## tables eau potable
+* ça vient...
 
 ---
 # [Symbologie StaR-Eau](accueil-symbologie)
