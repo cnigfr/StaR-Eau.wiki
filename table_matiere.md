@@ -19,7 +19,9 @@ table qui alimente les autres tables
 # tables communes
 tables communes ou partagées entre AEP et ASS
 * [ass_/aep_/affleurant](affleurant)
+    * [type](https://github.com/cnigfr/Reseaux-eaux/wiki/affleurant#type)
 * [ass_/aep_/genie civil](genie_civil)
+    *
 * [ass_/aep_/protection_mecanique](protection_mecanique)
 * [ass_/aep_/perimetre_gestion](perimetre_gestion)
 * [pluviometre](pluviometre)
