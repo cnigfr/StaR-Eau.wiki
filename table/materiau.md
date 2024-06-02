@@ -1,5 +1,9 @@
 `liste de valeurs` `com_materiau`
 
+> [!CAUTION]
+> les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
+
+
 **Materiau constitutif des élements.**
 
 Cette liste est composé de la fusion de plusieurs liste déjà présentes dans d'autre standard ou norme.
@@ -16,7 +20,7 @@ La colonne _ref13508_ fait référence au code complet de la norme [nf-en-135082
 Le code complet correspond à la concaténation du code principal des matériau constituant la structure du collecteur (ACD) et des codes caractéristiques du tableau C4 de la norme. ACDAA = aminate-ciment
 
 # catégorie
-Les matériaux sont aussi rangé par catégorie ou famille de matériau. cette nomenclature s'appuie sur les définitions suivantes : 
+Les matériaux sont aussi rangé par catégorie ou famille de matériau. cette nomenclature s'appuie sur les définitions suivantes :
 * métal : élément en métal
 * assemblage : matériau obtenu par liaison d'agrégats divers avec liants (béton, maçonnerie…)
 * plastique : élément en matière synthétique basée sur l'emploi des macromolécules

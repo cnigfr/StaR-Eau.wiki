@@ -1,3 +1,7 @@
+
+> [!CAUTION]
+> les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
+
 # tables principales (mères)
 table qui alimente les autres tables
 

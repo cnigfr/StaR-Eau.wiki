@@ -1,9 +1,16 @@
+`Principale` `Table dimension`
+
 > [!CAUTION]
 > les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
 
+Table mère des données communes à toutes les tables.
+
+:warning: **NE PAS INSCRIRE D’ÉLÉMENTS DIRECTEMENT DEDANS** :warning:
+
+Cette table n'a pas vocation à être chargée dans les projets.
+
 ---
-`Table principale`
-`Table dimension`
+
 
 # Gestion des dimensions
 

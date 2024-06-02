@@ -1,7 +1,13 @@
-`principale` `Table donnee_generale`
+`Principale` `Table donnee_generale`
 
 > [!CAUTION]
 > les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
+
+Table mère des données communes à toutes les tables.
+
+:warning: **NE PAS INSCRIRE D’ÉLÉMENTS DIRECTEMENT DEDANS** :warning:
+
+Cette table n'a pas vocation à être chargée dans les projets.
 
 ---
 # Champs fictif
@@ -36,8 +42,8 @@ Elle a été établit sur 2 critères : source de la donnée et méthode de coll
 
 code | valeurs | description | source | collecte
  --- | --- | --- | --- | ---
-recolt_certifie | récolement certifié | Récolement certifié – géomètre | source fiable | collecte fiable
-recolt_ancien | Récolement ancien | Récolement sans lever topo ou ancien | source fiable | collecte peu fiable
+recolement_certifie | récolement certifié | Récolement certifié – géomètre | source fiable | collecte fiable
+recolement_ancien | Récolement ancien | Récolement sans lever topo ou ancien | source fiable | collecte peu fiable
 projet_certifie | Projet vérifié ou certifié | Plan ou projet -réalisé et vérifié | source peu fiable | collecte fiable
 plan_realisation | Plan réalisation | Récolement, plan, projet vérifié mais non lever | source fiable | collecte non fiable ou inexistante
 croquis_certifie | Croquis vérifié | Croquis/mémoire – fait immédiatement et vérifié | source non fiable ou inexistante | collecte fiable
