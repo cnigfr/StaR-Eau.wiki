@@ -9,16 +9,34 @@ En partenariat avec CNIG, de l'OFB...
 Cette documentation se découpe en 2 parties :
 
 ***
+# APPEL A COMMENTAIRE
+![appel](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/logo/appel_commentaire.png)
+
+**Appel ouvert jusqu'au 04 octobre 2024 à 18h**
+
+> [!IMPORTANT]
+> Utiliser **__la pré-version d'appel à commentaire__** [release], si vous téléchargez le github (via le bouton <code>), la version peut différer (travail toujours en cours).
+
+## Comment commenter
+Vous pouvez commenter le travail sur  : [appel à commentaire]
+
+La pré-version demande encore du travail. Vos commentaires nous sont précieux pour réaliser un standard utile.
+
+N'hésiter pas à signaler, commenter, proposer, mais aussi à participer. Soyez critique, courtois, précis et souvenez-vous qu'il s'agit d'un standard, aucune demande de personnalisation ne sera prise en compte.
+
+> [!WARNING]
+> l'appel à commentaires en portent pas sur la symbologie
+
 # [Modèle de données StaR-Eau](accueil-modele)
 
 * [Modele](mcd-modele)
 * voir le modèle avec SchemaSpy : [Schema](https://stareau.pasq.fr/index.html)
 
 ***
-# Aide à la saisie
+## Aide à la saisie
 
 > [!CAUTION]
-> les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
+> les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais. elle seront complétée, y compris pendant l'appel à commentaires
 
 * [table des matières](table_matiere)
 

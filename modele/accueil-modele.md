@@ -2,21 +2,33 @@
 
 Vous êtes dans la partie modèle de données du groupe de travail Standards SIG de l'Astee (Association Scientifique et Technique pour l'Eau et l'assainissement) est mis à disposition selon les termes de la licence _Creative Commons Attribution 4.0 International_.
 
-## [Introduction](introduction-modele)
+# APPEL A COMMENTAIRE
+![appel](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/logo/appel_commentaire.png)
 
-## [modèle](accueil-modele)
+**Appel ouvert jusqu'au 04 octobre 2024 à 18h**
 
-* [modèle](mcd-modele)
+> [!IMPORTANT]
+> Utiliser **__la pré-version d'appel à commentaire__** [release], si vous téléchargez le github (via le bouton <code>), la version peut différer (travail toujours en cours).
 
-## [listes des tables](accueil-tables)
+## Comment commenter
+Vous pouvez commenter le travail sur  : [appel à commentaire]
 
-* [tables principales (mères)](tables-principales)
-* [tables communes](tables-communes)
-* [tables assainissement](tables-assainissement)
-* [tables eau potable](tables-eau-potable)
+La pré-version demande encore du travail. Vos commentaires nous sont précieux pour réaliser un standard utile.
 
-## [listes de valeurs](accueil-listes)
+N'hésiter pas à signaler, commenter, proposer, mais aussi à participer. Soyez critique, courtois, précis et souvenez-vous qu'il s'agit d'un standard, aucune demande de personnalisation ne sera prise en compte.
 
-* [listes communes](listes-communes)
-* [listes assainissement](listes-assainissement)
-* [listes eau potable](listes-eau-potable)
+> [!WARNING]
+> l'appel à commentaires en portent pas sur la symbologie
+
+# [Modèle de données StaR-Eau](accueil-modele)
+
+* [Modele](mcd-modele)
+* voir le modèle avec SchemaSpy : [Schema](https://stareau.pasq.fr/index.html)
+
+***
+## Aide à la saisie
+
+> [!CAUTION]
+> les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais. elle seront complétée, y compris pendant l'appel à commentaires
+
+* [table des matières](table_matiere)
