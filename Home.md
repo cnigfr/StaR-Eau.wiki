@@ -26,7 +26,7 @@ La pré-version demande encore du travail. Vos commentaires nous sont précieux 
 N'hésiter pas à signaler, commenter, proposer, mais aussi à participer. Soyez critique, courtois, précis et souvenez-vous qu'il s'agit d'un standard, aucune demande de personnalisation ne sera prise en compte.
 
 > [!WARNING]
-> l'appel à commentaires en portent pas sur la symbologie
+> l'appel à commentaires ne porte pas sur la symbologie
 
 ***
 
