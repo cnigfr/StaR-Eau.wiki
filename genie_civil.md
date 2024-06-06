@@ -8,4 +8,5 @@ Cette couche permet la représentation de la surface projeté au sol des ouvrage
 # Niveau
 Les niveaux correspondent aux "étages" par rapport au sol.
 Le niveau 0, est le niveau posé sur le sol.
-!(niveau génie civil)[ff]
+
+![niveau GC](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/niveau_gc.png)
