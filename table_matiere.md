@@ -16,36 +16,73 @@ table qui alimente les autres tables
     * [localisation](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#localisation)
     * [Maitre d'ouvrage, exploitant et entreprise](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#maitre-douvrage-exploitant-et-entreprise)
     * [Origine création ou mise à jour](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#origine-création-ou-mise-à-jour)
-* [noeud_reseau](noeud_reseau)
-* [canalisation](canalisation)
-* [emprise](emprise)
+* [noeud_reseau(élément ponctuel)](noeud_reseau)
+* [canalisation (élément linéaire)](canalisation)
+* [emprise (élément surfacique)](emprise)
 
 # tables communes
 tables communes ou partagées entre AEP et ASS
 * [ass_/aep_/affleurant](affleurant)
-    * [type](https://github.com/cnigfr/Reseaux-eaux/wiki/affleurant#type)
+    * type
 * [ass_/aep_/genie civil](genie_civil)
-    *
+    * niveau des ouvrages
 * [ass_/aep_/protection_mecanique](protection_mecanique)
+    * table liaison avec canalisation
 * [ass_/aep_/perimetre_gestion](perimetre_gestion)
+    * type
+    * accès et sûreté
 * [pluviometre](pluviometre)
+    * référence Météo France
 * [piezometre](piezometre)
+    * référence BSS
 * [point_geolocalisation](point_geolocalisation)
+    * mode de lever
 
 # tables assainissement
 tables spécifiques à l'assainissement (eaux usées et pluviales)
 * [ass_canalisation](ass_canalisation)
+    * fonction dans le réseau
+    * visitable
+    * bassin de collecte
+    * référence ouvrage aval
 * [ass_regard](ass_regard)
+    * type
+    * position (axial, déporté...)
+    * type de descente
 * [ass_pompage](ass_pompage)
+    * fonction
+    * débits
 * [ass_pretraitement](ass_pretraitement)
+    * type
+    * capacité
 * [ass_traitement](ass_traitement)
+    * code ouvrage SANDRE
+    * technologie
 * [ass_exutoire](ass_exutoire)
+    * destination
+    * code Topage
 * [ass_piece et piece hors topo](ass_piece)
+    * type
+    * topologique ou pas
 * [ass_chambre_depollution](ass_chambre_depollution)
+    * type
 * [ass_ouvrage_special](ass_ouvrage_special)
+    * type d'ouvrage
+    * réprésentation
 * [ass_bassin](ass_bassin)
+    * type
+    * fonction
+    * structure
 * [ass_equipement](ass_equipement)
+    * type
+    * fonction
 * [ass_point_mesure](ass_point_mesure)
+    * code SANDRE
+    * identifiant SANDRE
+* [engouffrement](engouffrement)
+    * ponctuel
+    * linéaire
+    * surfacique
 
 
 # tables eau potable
