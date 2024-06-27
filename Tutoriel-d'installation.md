@@ -13,6 +13,7 @@ Télélcharger la préversion soit :
 - base postgresql 13 / postgis 2.5
 
 Décompressez dans le répertoire de votre choix, vous obtiendrez :
+
 ![répertoire](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/installation/repertoire.png)
 
 - collections : contient la symbologie (répertoire compatible avec resource sharing)
@@ -26,10 +27,14 @@ Dans le répertoire **Standard StaR-Eau / gabarits gpkg**, vous disposez de :
 - eau_potable.gpkg
 - eau_potable_no_style.gpkg
 
-Dans assainissement.gpkg et eau_potable.gpkg, il est enregistré un projet QGIS de démo
+Dans assainissement.gpkg et eau_potable.gpkg, **il est enregistré un projet QGIS de démo**. Les fichiers indiqué _no_style ne contiennent que les couches brutes sans style par défaut et sans projet de démo QGIS.
 
 Vous pouvez l'ouvrir avec :
+
 ![ouvrir geopackage](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/installation/ouvrir_geopackage.png)
+
+1. choisir le fichier désiré là où vous l'avez décompressé
+2. vous pouvez cliquer OK
 
 ![ouvrir projet](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/installation/ouvrir_geopackage2.png)
 
@@ -41,17 +46,17 @@ Ce projet contient un ensemble pour se faire une idée du rendu, des formulaires
 
 ## Test avec base POSTGRESQL/POSTGIS
 Pour cela, vous devez possédez les droits pour créer une base de données, ou à minima des tables dans votre base.
-__Il est conseillé de ne pas tester dans votre base de production.__
+_**Il est conseillé de ne pas tester dans votre base de production.**_
 
-Dans le répertoire **Standard StaR-Eau / base postgis**, vous trouverez des fichiers .sql qu'il faut lancer dans l'ordre de la numérotation.
+Dans le répertoire **[Standard StaR-Eau / base postgis](https://github.com/cnigfr/Reseaux-eaux/tree/main/Standard%20StaR-Eau/base%20postgis)**, vous trouverez des fichiers .sql qu'il faut lancer dans l'ordre de la numérotation.
 
-Certains ajustements sont sûrement nécessaires suivants votre base de données, votre montage ou habitude de travail. N'hésiter pas à lire les commentaires dans les fichiers.
+Certains ajustements sont sûrement nécessaires suivant votre base de données, votre montage ou habitude de travail. N'hésiter pas à lire les commentaires dans les fichiers.
 
-Ces fichiers créent 7 schemas commençant par stareau_ et 1 afigeo_, si vous modifiez ces noms ou schémas, les fichiers de création seront à modifier.
+Ces fichiers créent 7 schémas commençant par stareau_ et 1 afigeo_, si vous modifiez ces noms ou schémas, les fichiers de création seront à modifier.
 
-Il n'y a aucune donnée fournie dans ces fichiers !
+Il n'y a _aucune donnée_ fournie dans ces fichiers !
 
-Il n'y a aucun projet QGIS fournis pour fonctionner avec la base de données (impossible de connaître les adresses, les connexions et les droits de votre base de données). Il vous faudra monter un projet avec votre logiciel SIG de toutes pièces.
+Il n'y a _aucun projet QGIS_ fournis pour fonctionner avec la base de données (impossible de connaître les adresses, les connexions et les droits de votre base de données). Il vous faudra monter un projet avec votre logiciel SIG de toutes pièces.
 
-Si vous utilisez QGIS, il est possible d'utiliser les styles enregistrés dans le répertoire **Standard StaR-Eau/fichiers QGIS/Style**.
-
+Si vous utilisez QGIS, il est possible d'utiliser les styles enregistrés dans le répertoire 
+[**Standard StaR-Eau/fichiers QGIS/Style**](https://github.com/cnigfr/Reseaux-eaux/tree/main/Standard%20StaR-Eau/fichiers%20QGIS/Style).
