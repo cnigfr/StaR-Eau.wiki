@@ -6,17 +6,20 @@ Dans la documentation du travail du groupe Réseaux-Eau du Standards SIG de l'As
 
 En partenariat avec CNIG, de l'OFB...
 
-Cette documentation se découpe en 2 parties :
+__Cette documentation se découpe en 2 parties__ :
 
 ***
 
-# APPEL A COMMENTAIRE
+# APPEL A COMMENTAIRES
 ![appel](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/logo/appel_commentaire.png)
 
 **Appel ouvert jusqu'au 04 octobre 2024 à 18h**
 
 > [!IMPORTANT]
 > Utiliser **_la pré-version d'appel à commentaire_** [release AC_juin_2024](https://github.com/cnigfr/Reseaux-eaux/releases/tag/AC_juin_2024), si vous téléchargez le github (via le bouton code), la version peut différer (travail toujours en cours).
+
+## comment tester
+VOus pouvez tester les couches grâce aux fichiers fournis dans la pré-version, [suivez le tuto ici]()
 
 ## Comment commenter
 Vous pouvez commenter le travail sur  : [appel à commentaire](https://cryptpad.fr/sheet/#/2/sheet/edit/wfNUCXes-vLBmd1O1kalH-T2/embed/)
