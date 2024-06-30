@@ -16,8 +16,13 @@ table qui alimente les autres tables
     * [localisation](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#localisation)
     * [Maitre d'ouvrage, exploitant et entreprise](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#maitre-douvrage-exploitant-et-entreprise)
     * [Origine création ou mise à jour](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#origine-création-ou-mise-à-jour)
+    
 * [noeud_reseau(élément ponctuel)](noeud_reseau)
+
 * [canalisation (élément linéaire)](canalisation)
+	* noeud amont noeud aval
+	* materiau ([voir page dédiée](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
+	
 * [emprise (élément surfacique)](emprise)
 
 # tables communes
