@@ -1,4 +1,4 @@
-`Commune` `AEP` `ASS` `genie_civil` :inbox_tray: `emprise`
+`Commune` `AEP` `ASS` `genie_civil` :baby_symbol:> `emprise`
 
 Les tables sont identiques pour AEP et ASS.
 

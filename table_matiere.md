@@ -34,9 +34,9 @@ table qui alimente les autres tables
 	
 # [Materiau](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
 
-	* colonne Stardt
-	* colonne ref13508
-	* colonne catégorie
+* colonne Stardt
+* colonne ref13508
+* colonne catégorie
 
 # tables communes
 tables communes ou partagées entre AEP et ASS
