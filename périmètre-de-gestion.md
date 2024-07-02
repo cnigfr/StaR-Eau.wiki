@@ -9,7 +9,7 @@ Il peut s'agir d'une périmètre de cloture (entendu ici comme une barrière phy
 
 L'enceinte est un espace clos mais pas par une barrière indépendante, il peut s'agir par exemple de bâtiment ou de génie civil.
 
-Le type administratif correspond à un périmètre délimité par un acte administratif ou légal. Il s'agit ici des parcelles, d'une convention d'occupation, d'une servitude...Ce périmètre est soit réelle soit fictif.
+Le type administratif correspond à un périmètre délimité par un acte administratif ou légal. Il s'agit ici des parcelles, d'une convention d'occupation, d'une servitude...Ce périmètre est soit réel soit fictif.
 
 A noter que les périmètre de gestion peuvent se superposer, exemple :
 Une installation est sur une parcelle, la cloture n'est pas sur la limite de propriété, et l'ouvrage est interdit à l'accès.
