@@ -21,7 +21,7 @@ table qui alimente les autres tables
 
 * [canalisation (élément linéaire)](canalisation)
 	* noeud amont noeud aval
-	* materiau ([voir page dédiée](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
+	* materiau ([voir page dédiée](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau))
 	* mode de circulation
 	* type de pose
 	* raison de pose
@@ -33,6 +33,7 @@ table qui alimente les autres tables
 	* relation entre emprise et noeuds
 	
 # [Materiau](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
+
 	* colonne Stardt
 	* colonne ref13508
 	* colonne catégorie
@@ -41,17 +42,24 @@ table qui alimente les autres tables
 tables communes ou partagées entre AEP et ASS
 * [ass_/aep_/affleurant](affleurant)
     * type
+    
 * [ass_/aep_/genie civil](genie_civil)
     * niveau des ouvrages
+    
 * [ass_/aep_/protection_mecanique](protection_mecanique)
+	* type
     * table liaison avec canalisation
+    
 * [ass_/aep_/perimetre_gestion](perimetre_gestion)
     * type
     * accès et sûreté
+    
 * [pluviometre](pluviometre)
     * référence Météo France
+    
 * [piezometre](piezometre)
     * référence BSS
+    
 * [point_geolocalisation](point_geolocalisation)
     * mode de lever
 
@@ -62,40 +70,52 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
     * visitable
     * bassin de collecte
     * référence ouvrage aval
+    
 * [ass_regard](ass_regard)
     * type
     * position (axial, déporté...)
     * type de descente
+    
 * [ass_pompage](ass_pompage)
     * fonction
     * débits
+    
 * [ass_pretraitement](ass_pretraitement)
     * type
     * capacité
+    
 * [ass_traitement](ass_traitement)
     * code ouvrage SANDRE
     * technologie
+    
 * [ass_exutoire](ass_exutoire)
     * destination
     * code Topage
+    
 * [ass_piece et piece hors topo](ass_piece)
     * type
     * topologique ou pas
+    
 * [ass_chambre_depollution](ass_chambre_depollution)
     * type
+    
 * [ass_ouvrage_special](ass_ouvrage_special)
     * type d'ouvrage
     * réprésentation
+    
 * [ass_bassin](ass_bassin)
     * type
     * fonction
     * structure
+    
 * [ass_equipement](ass_equipement)
     * type
     * fonction
+    
 * [ass_point_mesure](ass_point_mesure)
     * code SANDRE
     * identifiant SANDRE
+    
 * [engouffrement](engouffrement)
     * ponctuel
     * linéaire
