@@ -1,4 +1,4 @@
-`commune` `AEP` `genie_civil`
+`Commune` `AEP` `ASS` `genie_civil` :inbox_tray: `emprise`
 
 # Génie civil
 Le génie civil représente toutes les constructions attenantes au réseau : emprise des ouvrages, des bâtiments, des constructions.

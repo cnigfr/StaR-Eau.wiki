@@ -6,24 +6,36 @@
 table qui alimente les autres tables
 
 * [Gestion des dimensions](https://github.com/cnigfr/Reseaux-eaux/wiki/dimensions)
-    * [Forme](https://github.com/cnigfr/Reseaux-eaux/wiki/dimensions#forme-com_formecsv)
-    * [unité](https://github.com/cnigfr/Reseaux-eaux/wiki/dimensions#unit%C3%A9-com_unitecsv)
-    * [exemple de prise de dimension](https://github.com/cnigfr/Reseaux-eaux/wiki/dimensions#exemple-de-prise-de-dimension)
-
+    * Forme
+    * unité
+    * exemple de prise de dimension
+    
 * [données générales](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale)
-    * [Champs fictif](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#champs-fictif)
-    * [Gestion des dates](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#gestion-des-dates)
-    * [localisation](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#localisation)
-    * [Maitre d'ouvrage, exploitant et entreprise](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#maitre-douvrage-exploitant-et-entreprise)
-    * [Origine création ou mise à jour](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#origine-création-ou-mise-à-jour)
+    * Champs fictif
+    * Gestion des dates
+    * localisation
+    * Maitre d'ouvrage, exploitant et entreprise
+    * Origine création ou mise à jour
     
 * [noeud_reseau(élément ponctuel)](noeud_reseau)
 
 * [canalisation (élément linéaire)](canalisation)
 	* noeud amont noeud aval
 	* materiau ([voir page dédiée](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
+	* mode de circulation
+	* type de pose
+	* raison de pose
+	* diamètre équivalent
+	* revêtement interieur
 	
 * [emprise (élément surfacique)](emprise)
+	* visible
+	* relation entre emprise et noeuds
+	
+# [Materiau](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
+	* colonne Stardt
+	* colonne ref13508
+	* colonne catégorie
 
 # tables communes
 tables communes ou partagées entre AEP et ASS
