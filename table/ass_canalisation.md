@@ -7,11 +7,11 @@ Le sens de saisie doit être dans la mesure du possible dans le sens d'écouleme
 Par ailleurs, un tronçon doit être saisie entre 2 noeuds.
 
 Exemple rapide d'illustration :
-![saisie cana](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/saisie_cana_ass.mp4)
 
+https://github.com/cnigfr/Reseaux-eaux/assets/108521114/c90ab870-0b54-4d07-a92a-0a5fd0588a5a
 
 # fonction dans le réseau
-La fonction de la canalisation dans le réseau caractérise sa ** fonction principale **.
+La fonction de la canalisation dans le réseau caractérise sa **fonction principale**.
 
 # altitude fil d'eau
 La mesure s'entend NGF IGN69.
