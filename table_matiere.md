@@ -50,7 +50,7 @@ tables communes ou partagées entre AEP et ASS
 	* type
     * table liaison avec canalisation
     
-* [ass_/aep_/perimetre_gestion](perimetre_gestion)
+* [ass_/aep_/perimetre_gestion](périmètre-de-gestion)
     * type
     * accès et sûreté
     
