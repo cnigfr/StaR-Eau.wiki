@@ -1,3 +1,4 @@
+`Commune` `piezometre` `table indépendante`
 
 # référence BSS
 
@@ -10,13 +11,13 @@ ou
 
 Ceci permet l'accès aux fiches, par exemple :
 * dossier infoterre
-* http://ficheinfoterre.brgm.fr/InfoterreFiche/ficheBss.action?id=BSS000VHWC
+	* http://ficheinfoterre.brgm.fr/InfoterreFiche/ficheBss.action?id=BSS000VHWC
 
 * fiche ADES
-* https://ades.eaufrance.fr/Fiche/PtEau?Code=02761X0032/PZ
+	* https://ades.eaufrance.fr/Fiche/PtEau?Code=02761X0032/PZ
 
 * ou au mesure de nappe
-* https://ades.eaufrance.fr/Fiche/PtEau?Code=02761X0032/PZ#mesures
+	* https://ades.eaufrance.fr/Fiche/PtEau?Code=02761X0032/PZ#mesures
 
 ***
 
