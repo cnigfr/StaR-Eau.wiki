@@ -1,4 +1,4 @@
-`ASS` `ass_canalisation` :baby_symbol: `canalisation`
+`ASS` `ass_canalisation` :link: `canalisation`
 
 # saisie
 La saisie doit être toplogique. Il conviendra de saisir d'abord les noeuds (regards, ouvrages...) avant de saisir les canalisations.

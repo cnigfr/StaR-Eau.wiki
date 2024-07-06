@@ -38,6 +38,8 @@ table qui alimente les autres tables
 * colonne ref13508
 * colonne catégorie
 
+---
+
 # tables communes
 tables communes ou partagées entre AEP et ASS
 * [ass_/aep_/affleurant](affleurant)
@@ -62,15 +64,16 @@ tables communes ou partagées entre AEP et ASS
     
 * [point_geolocalisation](point_geolocalisation)
     * mode de lever
-
+---
 # tables assainissement
 tables spécifiques à l'assainissement (eaux usées et pluviales)
 * [ass_canalisation](ass_canalisation)
+    * saisie
     * fonction dans le réseau
     * visitable
     * bassin de collecte
     * référence ouvrage aval
-    
+
 * [ass_regard](ass_regard)
     * type
     * position (axial, déporté...)
@@ -121,10 +124,21 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
     * linéaire
     * surfacique
 
+# branchement Assainissement
 
+* [ass_canalisation_branchement](ass_canalisation_branchement)
+    * saisie
+
+* [ass_point_collecte](ass_point_collecte)
+
+* [ass_raccord_branchement](ass_raccord_branchement)
+
+---
 # tables eau potable
 tables spécifiques à l'eau potable
 * ça vient...
+
+# branchement Eau Potable
 
 # autres tables
 tables de mise en relation
