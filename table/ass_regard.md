@@ -13,7 +13,7 @@ Un regard est déporté lorsque que l'axe du regard (ou de la descente) est élo
 
 Pour un regard déporté, il est conseillé de créer un regard borgne sur la canalaisation principale, une canalisation type "galerie" vers un regard de visite permettant l'accès.
 
-![saisie](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/regard_position.png)
+![saisie_regard_deporte](https://github.com/cnigfr/Reseaux-eaux/assets/108521114/43758cb7-9e9d-4700-812b-c161dce864b5)
 
 # type de descente
 Il existe plusieurs type de descente dans les regards, parfois à demeure, parfois à apporter.
