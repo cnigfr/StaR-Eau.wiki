@@ -17,3 +17,25 @@ Pour un regard déporté, il est conseillé de créer un regard borgne sur la ca
 
 # type de descente
 Il existe plusieurs type de descente dans les regards, parfois à demeure, parfois à apporter.
+
+## échelle
+
+![source https://www.idreva.com/produits-composites/echelle-composite/echelle-assainissement/](https://cdnimg.idreva.com/wp-content/uploads/2022/05/echelle-coulissante-acs.webp)
+
+## échelle mobile
+
+![source https://www.distel.fr/travail-hauteur/echelle-professionnelle/echelle-simple/echelle-regard/](https://www.distel.fr/wp-content/uploads/2018/11/simple-300x500.jpg)
+
+## échelon simple
+
+![source https://www.baekelite.com/](https://www.baekelite.com/wp-content/uploads/2018/05/Echelon-Lime-768x1024.jpg)
+
+## échelon double
+![source https://www.draindomain.com/](https://www.draindomain.com/Images/step%20irons.jpg)
+
+## trous dans la paroi
+
+désolé, pas de photo :/
+
+## aucun
+    devinez :smile:
