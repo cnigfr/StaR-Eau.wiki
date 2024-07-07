@@ -2,6 +2,8 @@
 > [!CAUTION]
 > les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
 
+:-1: = pas fait
+
 # tables principales (mères)
 table qui alimente les autres tables
 
@@ -79,47 +81,47 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
     * position (axial, déporté...)
     * type de descente
     
-* [ass_pompage](ass_pompage)
+* [ass_pompage](ass_pompage) :-1:
     * fonction
     * débits
     
-* [ass_pretraitement](ass_pretraitement)
+* [ass_pretraitement](ass_pretraitement) :-1:
     * type
     * capacité
     
-* [ass_traitement](ass_traitement)
+* [ass_traitement](ass_traitement) :-1:
     * code ouvrage SANDRE
     * technologie
     
-* [ass_exutoire](ass_exutoire)
+* [ass_exutoire](ass_exutoire) :-1:
     * destination
     * code Topage
     
-* [ass_piece et piece hors topo](ass_piece)
+* [ass_piece et piece hors topo](ass_piece) :-1:
     * type
     * topologique ou pas
     
-* [ass_chambre_depollution](ass_chambre_depollution)
+* [ass_chambre_depollution](ass_chambre_depollution) :-1:
     * type
     
-* [ass_ouvrage_special](ass_ouvrage_special)
+* [ass_ouvrage_special](ass_ouvrage_special) :-1:
     * type d'ouvrage
     * réprésentation
     
-* [ass_bassin](ass_bassin)
+* [ass_bassin](ass_bassin) :-1:
     * type
     * fonction
     * structure
     
-* [ass_equipement](ass_equipement)
+* [ass_equipement](ass_equipement) :-1:
     * type
     * fonction
     
-* [ass_point_mesure](ass_point_mesure)
+* [ass_point_mesure](ass_point_mesure) :-1:
     * code SANDRE
     * identifiant SANDRE
     
-* [engouffrement](engouffrement)
+* [engouffrement](engouffrement) :-1:
     * ponctuel
     * linéaire
     * surfacique
@@ -130,16 +132,21 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
     * saisie
 
 * [ass_point_collecte](ass_point_collecte)
+    * type de point
+    * type d'usager
+    * référence
 
-* [ass_raccord_branchement](ass_raccord_branchement)
+* [ass_raccord_branchement](ass_raccord_branchement) :-1:
+    * type de raccord
+    * référence à la canalisation
 
 ---
-# tables eau potable
+# tables eau potable :-1:
 tables spécifiques à l'eau potable
 * ça vient...
 
-# branchement Eau Potable
+# branchement Eau Potable :-1:
 
-# autres tables
+# autres tables :-1:
 tables de mise en relation
 * bientôt
