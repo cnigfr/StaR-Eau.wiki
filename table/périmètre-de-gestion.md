@@ -1,4 +1,4 @@
-`Commune` `AEP` `ASS` `protection_mecanique` :baby_symbol:> `emprise`
+`Commune` `AEP` `ASS` `protection_mecanique` :link:> `emprise`
 
 Les tables sont identiques pour AEP et ASS.
 
