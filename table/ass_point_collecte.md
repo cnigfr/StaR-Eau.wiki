@@ -21,7 +21,8 @@ Ceci correspond au type de "boite de branchement" installée. Egalement appelé 
 ## borgne
 
 ## étanche
-![source PAM](https://www.pamline.fr/sites/pamline.fr/files/externals/fca91e7aeefb3035c81d2e12d244bf56.jpg)
+
+![source https://www.boesken.de/](https://www.boesken.de/media/image/84/31/06/downloadTkBDeFTV94v0z_200x200.jpg)
 
 # type d'usager
 Le type d'usager permet de connaître le type de rejet.
