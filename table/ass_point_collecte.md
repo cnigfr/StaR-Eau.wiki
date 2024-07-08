@@ -1,4 +1,4 @@
-`ASS` `ass_regard` :link: `noeud_reseau`
+`ASS` `ass_point_collecte` :link: `noeud_reseau`
 
 # type de point de collecte
 Ceci correspond au type de "boite de branchement" installée. Egalement appelé "tabouret" ou "regard de branchement".
