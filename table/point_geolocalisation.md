@@ -1,4 +1,4 @@
-`commun` `point_geolocalisation` `table indépendante`
+`Commune` `AEP` `ASS` `point_geolocalisation` `table indépendante`
 
 Point geolocalisation ou communément appelé point GPS, permettent d'avoir des points de référence pour le tracé des conduites.
 

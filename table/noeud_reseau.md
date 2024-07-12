@@ -5,6 +5,6 @@
 
 Table mère des autres tables de points.
 
-:warning: **NE PAS INSCRIRE D’ÉLÉMENTS DIRECTEMENT DEDANS** :warning:
+> [!WARNING] > **NE PAS INSCRIRE D’ÉLÉMENTS DIRECTEMENT DEDANS**
 
 Cette table n'a pas vocation à être chargée dans les projets.

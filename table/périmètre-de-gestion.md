@@ -1,8 +1,9 @@
-`Commune` `AEP` `ASS` `protection_mecanique` :link:> `emprise`
+`Commune` `AEP` `ASS` `perimetre_gestion` :link:> `emprise`
 
 Les tables sont identiques pour AEP et ASS.
 
 # type de périmètre
+
 Ceci de permet de caractériser l'emprise dessinée.
 
 Il peut s'agir d'une périmètre de cloture (entendu ici comme une barrière physique : cloture simple, rigide, muret, mur, roncier....).
@@ -15,7 +16,6 @@ A noter que les périmètre de gestion peuvent se superposer, exemple :
 Une installation est sur une parcelle, la cloture n'est pas sur la limite de propriété, et l'ouvrage est interdit à l'accès.
 
 ![perimètre](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/perimetre_gestion.png)
-
 
 # type d'accès et sûreté
 
