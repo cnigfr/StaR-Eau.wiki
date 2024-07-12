@@ -78,12 +78,12 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
   - type
   - position (axial, déporté...)
   - type de descente
-- [ass_pompage](ass_pompage) :-1:
+- [ass_pompage](ass_pompage)
   - fonction
   - débits
-- [ass_pretraitement](ass_pretraitement) :-1:
+- [ass_pretraitement](ass_pretraitement)
   - type
-  - capacité
+  - capacité / volume
 - [ass_traitement](ass_traitement) :-1:
   - code ouvrage SANDRE
   - technologie
