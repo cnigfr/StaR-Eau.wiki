@@ -1,11 +1,11 @@
-`ass` `table ass_exutoire`
+`ass` `table ass_exutoire` :link: `noeud_reseau`
 
 # Point de rejet dans le milieu récepteur
 
 ## destination ([ass_destination](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/ass_destination.csv))
 
-
 ## code_topage
+
 référence au milieu récepteur identifié par son code dans la BD topage(c), si existant et/ou applicable.
 
 attribut **CdOH** dans BD TOPAGE du type : 04C0000002000881128

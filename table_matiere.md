@@ -3,6 +3,7 @@
 
 :-1: = pas fait
 
+
 # tables principales (mères)
 
 table qui alimente les autres tables
@@ -84,21 +85,21 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
 - [ass_pretraitement](ass_pretraitement)
   - type
   - capacité / volume
-- [ass_traitement](ass_traitement) :-1:
+- [ass_traitement](ass_traitement)
   - code ouvrage SANDRE
   - technologie
-- [ass_exutoire](ass_exutoire) :-1:
+- [ass_exutoire](ass_exutoire)
   - destination
   - code Topage
-- [ass_piece et piece hors topo](ass_piece) :-1:
+- [ass_piece et piece hors topo](ass_piece)
   - type
   - topologique ou pas
-- [ass_chambre_depollution](ass_chambre_depollution) :-1:
+- [ass_chambre_depollution](ass_chambre_depollution)
   - type
-- [ass_ouvrage_special](ass_ouvrage_special) :-1:
+- [ass_ouvrage_special](ass_ouvrage_special)
   - type d'ouvrage
   - réprésentation
-- [ass_bassin](ass_bassin) :-1:
+- [ass_bassin](ass_bassin)
   - type
   - fonction
   - structure
