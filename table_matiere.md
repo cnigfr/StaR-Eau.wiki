@@ -1,10 +1,24 @@
 > [!CAUTION]
 > les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais
 
-:-1: = pas fait
+<!-- TOC -->
 
+### sommaire
+
+- [tables principales (mères)](#tables-principales-mères)
+- [tables communes](#tables-communes)
+- [Matériau](#matériau)
+- [tables assainissement](#tables-assainissement)
+- [branchement Assainissement](#branchement-assainissement)
+- [tables eau potable :-1:](#tables-eau-potable--1)
+- [branchement Eau Potable :-1:](#branchement-eau-potable--1)
+- [autres tables :-1:](#autres-tables--1)
+  <!-- /TOC -->
+  :-1: = pas fait
 
 # tables principales (mères)
+
+[haut](###sommaire)
 
 table qui alimente les autres tables
 
@@ -32,15 +46,11 @@ table qui alimente les autres tables
   - visible
   - relation entre emprise et noeuds
 
-# [Materiau](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
-
-- colonne Stardt
-- colonne ref13508
-- colonne catégorie
-
 ---
 
 # tables communes
+
+[haut](###sommaire)
 
 tables communes ou partagées entre AEP et ASS
 
@@ -63,7 +73,21 @@ tables communes ou partagées entre AEP et ASS
 
 ---
 
+# Matériau
+
+[haut](###sommaire)
+
+[page dédiée au matériau](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
+
+- colonne Stardt
+- colonne ref13508
+- colonne catégorie
+
+---
+
 # tables assainissement
+
+[haut](###sommaire)
 
 tables spécifiques à l'assainissement (eaux usées et pluviales)
 
@@ -116,6 +140,8 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
 
 # branchement Assainissement
 
+[haut](###sommaire)
+
 - [ass_canalisation_branchement](ass_canalisation_branchement)
 
   - saisie
@@ -134,13 +160,19 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
 
 # tables eau potable :-1:
 
+[haut](###sommaire)
+
 tables spécifiques à l'eau potable
 
 - ça vient...
 
 # branchement Eau Potable :-1:
 
+[haut](###sommaire)
+
 # autres tables :-1:
+
+[haut](###sommaire)
 
 tables de mise en relation
 
