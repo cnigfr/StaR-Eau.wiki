@@ -17,7 +17,7 @@
   :-1: = pas fait
 
 # tables principales (mères)
-<div style="text-align: right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
 
 table qui alimente les autres tables
 
@@ -49,7 +49,7 @@ table qui alimente les autres tables
 
 # tables communes
 
-<div style="text-align: right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
 
 tables communes ou partagées entre AEP et ASS
 
@@ -74,7 +74,7 @@ tables communes ou partagées entre AEP et ASS
 
 # Matériau
 
-<div style="text-align: right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
 
 [page dédiée au matériau](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
 
@@ -86,7 +86,7 @@ tables communes ou partagées entre AEP et ASS
 
 # tables assainissement
 
-<div style="text-align: right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
 
 tables spécifiques à l'assainissement (eaux usées et pluviales)
 
@@ -139,7 +139,7 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
 
 # branchement Assainissement
 
-<div style="text-align: right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
 
 - [ass_canalisation_branchement](ass_canalisation_branchement)
 
@@ -159,7 +159,7 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
 
 # tables eau potable :-1:
 
-<div style="text-align: right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
 
 tables spécifiques à l'eau potable
 
@@ -167,11 +167,11 @@ tables spécifiques à l'eau potable
 
 # branchement Eau Potable :-1:
 
-<div style="text-align: right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
 
 # autres tables :-1:
 
-<div style="text-align: right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
 
 tables de mise en relation
 
