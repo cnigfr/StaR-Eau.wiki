@@ -5,7 +5,8 @@
 
 Table mère des autres tables surfaciques.
 
-> [!WARNING] > **NE PAS INSCRIRE D’ÉLÉMENTS DIRECTEMENT DEDANS**
+> [!WARNING]
+> **NE PAS INSCRIRE D’ÉLÉMENTS DIRECTEMENT DEDANS**
 
 Cette table n'a pas vocation à être chargée dans les projets.
 
@@ -17,4 +18,4 @@ L'emprise est-elle visible, si c'est celle-ci est enterrée ou virtuelle, elle n
 
 # Relations avec les éléments ponctuels
 
-Une table de relation est prévue entre les emprises (éléments surfaciques) et les noeuds (éléments ponctuels). Les ouvrages sont representés dans le modèle par une éléments ponctuels afin de garder une cohérence topologique réseau, toutefois, ils peuvent être relié à une emprise afin de materialiser leur surface réelle. Cette table de relation permet la jointure entre 1 ou plusieurs éléments ponctuels et une surface.
+Une table de relation est prévue entre les emprises (éléments surfaciques) et les nœuds (éléments ponctuels). Les ouvrages sont représentés dans le modèle par une éléments ponctuels afin de garder une cohérence topologique réseau, toutefois, ils peuvent être relié à une emprise afin de matérialiser leur surface réelle. Cette table de relation permet la jointure entre 1 ou plusieurs éléments ponctuels et une surface.
