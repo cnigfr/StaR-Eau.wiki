@@ -5,7 +5,8 @@
 
 Table mère des autres tables linéaires. Elle a gardé son nom du RAEPA V1.
 
-> [!WARNING] > **NE PAS INSCRIRE D’ÉLÉMENTS DIRECTEMENT DEDANS**
+> [!WARNING]
+> **NE PAS INSCRIRE D’ÉLÉMENTS DIRECTEMENT DEDANS**
 
 Cette table n'a pas vocation à être chargée dans les projets.
 
