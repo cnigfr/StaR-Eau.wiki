@@ -20,7 +20,7 @@ les formes sont
 
 ![forme](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/com_forme.png)
 
-## [Unité](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_unite.csv))
+## [Unité](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_unite.csv)
 
 les unités s'appliquent pour les 6 champs de dimension, exemple : si vous indiquez 'mm' toutes les dimensions doivent être en mm
 
