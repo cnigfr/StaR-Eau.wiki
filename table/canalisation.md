@@ -12,11 +12,11 @@ Cette table n'a pas vocation à être chargée dans les projets.
 
 Elle comprend les champs communs à toutes les canalisations.
 
-# noeud initial et noeud terminal
+# nœud initial et nœud terminal
 
 Ces champs doivent comporter l'identifiant unique noeud_reseau, ceci permet de vérifier la topologie et permettre sa reconstruction si nécessaire.
 
-# materiau
+# matériau
 
 Voir la [page dédiée](materiau)
 
@@ -40,9 +40,9 @@ La raison de pose est comme son nom l'indique le pourquoi de la pose. Ceci est i
 
 # diamètre équivalent
 
-Ce diamètre équivalent ou nominale permet de ficxer une seule dimension de conduite, de manière courante et pour faciliter la compréhension, l'exploitation ou le dimensionnement. Ainsi, ici peuvent indiqué indifferement le diametre interieur ou exterieur : on parlera d'un 400 béton ou d'un 200 PVC....
+Ce diamètre équivalent ou nominale permet de fixer une seule dimension de conduite, de manière courante et pour faciliter la compréhension, l'exploitation ou le dimensionnement. Ainsi, ici peuvent indiqué indifféremment le diamètre intérieur ou extérieur : on parlera d'un 400 béton ou d'un 200 PVC…
 
-Ce champs sert aussi pour la modelisation ou les calculs, notamment dans le cas d'ovoïde, ou le diametre équivalent sera le diametre d'une section circulaire équivalente.
+Ce champs sert aussi pour la modélisation ou les calculs, notamment dans le cas d'ovoïde, ou le diamètre équivalent sera le diamètre d'une section circulaire équivalente.
 
 > à titre d'exemple ([source](https://travaux-publics.blogspot.com/2012/03/correspondance-des-sections-ovoide_09.html))
 
@@ -56,7 +56,7 @@ Ce champs sert aussi pour la modelisation ou les calculs, notamment dans le cas 
 
 # [revêtement interieur](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_revetement_interieur.csv)
 
-Le revêtement interieur correspond soit :
+Le revêtement intérieur correspond soit :
 
-- au revêtement d'un tuyau neuf ayant une couche interieure. Exemple : tuyaux fonte avec revêtement mortier de ciment
-- au revêtement après réhabilitation par technique sans tranchée. Exemple : epoxy après chemisage
+- au revêtement d'un tuyau neuf ayant une couche intérieure. Exemple : tuyaux fonte avec revêtement mortier de ciment
+- au revêtement après réhabilitation par technique sans tranchée. Exemple : époxy après chemisage
