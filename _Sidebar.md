@@ -15,3 +15,6 @@
 * [Symboles communs](02-Symboles-Communs)
 * [Symboles Assainissement](03-Symboles-Assainissement)
 * [Symboles Eau Potable](04-Symboles-Eau-Potable)
+---
+***Nous recherchons des images libre de droits pour illustrer les articles. 
+Merci pour votre aide.***
