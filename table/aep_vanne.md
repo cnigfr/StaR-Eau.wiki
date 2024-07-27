@@ -6,4 +6,4 @@ Table des vannes réseaux, les vannes de branchement sont la table *aep_vanne_br
 
 # sens fermeture
 
-![fsh-fah300](https://github.com/user-attachments/assets/49ba252f-f48d-44e4-8d44-1b605b829b67)
+![fsh-fah300](https://github.com/user-attachments/assets/0a79ecc0-2d1e-4e4f-8ac2-f02c67b81ec4)
