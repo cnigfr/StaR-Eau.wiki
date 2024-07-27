@@ -4,6 +4,10 @@
 
 ## destination ([ass_destination](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/ass_destination.csv))
 
+La destination est soit :
+- articielle : réseau pluvial, retenue...
+- naturelle : cours d'eau, plan d'eau, mer... 
+
 ## code_topage
 
 référence au milieu récepteur identifié par son code dans la BD topage(c), si existant et/ou applicable.

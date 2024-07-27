@@ -127,13 +127,13 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
   - type
   - fonction
   - structure
-- [ass_equipement](ass_equipement) :-1:
+- [ass_equipement](ass_equipement)
   - type
   - fonction
-- [ass_point_mesure](ass_point_mesure) :-1:
+- [ass_point_mesure](ass_point_mesure)
   - code SANDRE
   - identifiant SANDRE
-- [engouffrement](engouffrement) :-1:
+- [engouffrement](engouffrement)
   - ponctuel
   - linéaire
   - surfacique

@@ -2,19 +2,20 @@
 
 `ASS` `ass_piece_hors_topo` `indépendante`
 
-# type
+# Type de Pièces dans les Réseaux de Canalisations
+Dans les réseaux de canalisations, les pièces jouent un rôle crucial en tant qu'éléments de liaison entre les canalisations ou les ouvrages.
 
-Les pièces sont tous les éléments de liaison entre les canalisations ou les ouvrages. Ce sont tous els accessoires du réseau : coude, raccord, cône...
+Elles comprennent divers accessoires tels que les coudes, les raccords, les cônes, les tés, et les bouchons. Ces pièces peuvent être classées en deux catégories : **topologiques** et **non topologiques**.
 
-# topologique ou pas
+# Table de Classification des Pièces
 
-2 tables sont disponibles sont identiques. La table **ass_piece_hors_topo** n'est pas une fille de la couche **noeud_reseau**.
+Deux tables sont disponibles pour classer les pièces, notamment la table **ass_piece_hors_topo** qui n'est pas une sous-catégorie de la couche noeud_reseau contrairement à **ass_piece**. 
 
-Cela permet de faire la différence entre les pièces qui "coupent" le réseau et celles qui n'ont pas d'influence sur le tracé ou l'écoulement des eaux, en vue de la modélisation ou de la simplification des tracés.
+Cette distinction permet de différencier les pièces qui influent sur le tracé ou l'écoulement des eaux (topologiques) de celles qui n'ont pas d'influence sur ces aspects, en vue de la modélisation ou de la simplification des tracés.
 
-**Toutefois, le rattachement à un noeud dépend des bases existantes, des pratiques et de la taille des pièces. C'est pour cela que les tables sont identiques.**
+Il est important de noter que le rattachement à un nœud dépend des bases existantes, des pratiques et de la taille des pièces, ce qui explique l'existence et la similarité des 2 tables.
 
-exemple
+Exemple de Classification des Pièces :
 | piece | plutôt topologique |  |
 | ------ | ------ | ------ |
 |   coude   | non     |      |
@@ -23,9 +24,9 @@ exemple
 |   cône   |  oui    |  induit un changement de diametre   |
 |   bouchon   |   oui   |   bloque la circulation de l'eau   |
 
-# rattachement à la canalisation
-Un seul permet d'affecter un identifiant de canalisation principale à la pièce.
+# Rattachement à la Canalisation
+Pour les **pièces hors-topologie**, un seul champ permet d'affecter un identifiant de canalisation principale à la pièce. Ce champ est spécifiquement utile pour les pièces hors-topologie qui ne sont reliées à aucun nœud.
 
-Ce champs est utile que pour les pièces hors-topologie car relié à aucun noeud. En cas de topologie, c'est l'identifiant du noeud qui permet les relations.
+En cas de **topologie**, c'est l'identifiant du nœud qui permet les relations. Ainsi, pour les pièces hors-topologie, l'identification de la canalisation à laquelle elles sont rattachées est essentielle pour retrouver toutes les pièces sur cette canalisation.
 
-Pour les pièces hors-topologie, celle-ci doivent être accrochée à une canalisation sans être sur un noeud, On peut donc utiliser l'indentifiant de canalisation pour retrouver toutes les pièces sur cette canalisation.
+En résumé, la classification des pièces dans les réseaux de canalisations en tant que topologiques ou non topologiques, ainsi que leur rattachement à la canalisation, sont des éléments clés pour la modélisation et la gestion efficace des réseaux de canalisations.
