@@ -12,6 +12,8 @@ Les trois tables "ENGOUFFREMENT" contiennent les mêmes attributs spécifiques (
 
 ![source batiproduits.com](https://imgs.search.brave.com/2CdFjEE66PXSKpSPGUE3XjUzQOmzod2h38KAjJIHnII/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YmF0aXByb2R1aXRz/LmNvbS9pbWcvY2Fu/aXZlYXV4LWEtZ3Jp/bGxlLWVuLXBwLXBv/dXItZXZhY3VhdGlv/bi1kZXMtZWF1eC1w/bHV2aWFsZXMtcHJh/dGlrby1lYXN5LTEw/MC0xMzAtMDExMDU3/MTU4LXByb2R1Y3Rf/bWF4aS5qcGc)
 
+![grille2](https://github.com/user-attachments/assets/0f66df44-5466-4aed-880f-d730b4d87a89)
+
 ## caniveau
 
 ![https://fr.wikipedia.org/wiki/Ruisseau_(caniveau)](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Ruisseau_dans_le_Vieux_Lyon.JPG/220px-Ruisseau_dans_le_Vieux_Lyon.JPG)
@@ -32,6 +34,8 @@ Les trois tables "ENGOUFFREMENT" contiennent les mêmes attributs spécifiques (
 
 ## grille double
 
+Pas sûr des images, merci de votre aide !
+![3grilles](https://github.com/user-attachments/assets/c6eacb67-c634-4e41-859c-3c327250971d)
 
 # décantation
 
