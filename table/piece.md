@@ -1,6 +1,6 @@
-`ASS` `ass_piece` :link: `noeud_reseau`
+`ASS` `AEP` `aep/ass_piece` :link: `noeud_reseau`
 
-`ASS` `ass_piece_hors_topo` `indépendante`
+`ASS` `AEP` `aep/ass_piece_hors_topo` `indépendante`
 
 # Type de Pièces dans les Réseaux de Canalisations
 Dans les réseaux de canalisations, les pièces jouent un rôle crucial en tant qu'éléments de liaison entre les canalisations ou les ouvrages.
@@ -9,7 +9,7 @@ Elles comprennent divers accessoires tels que les coudes, les raccords, les côn
 
 # Table de Classification des Pièces
 
-Deux tables sont disponibles pour classer les pièces, notamment la table **ass_piece_hors_topo** qui n'est pas une sous-catégorie de la couche noeud_reseau contrairement à **ass_piece**. 
+Deux tables sont disponibles pour classer les pièces, notamment la table **aep/ass_piece_hors_topo** qui n'est pas une sous-catégorie de la couche noeud_reseau contrairement à **aep/ass_piece**. 
 
 Cette distinction permet de différencier les pièces qui influent sur le tracé ou l'écoulement des eaux (topologiques) de celles qui n'ont pas d'influence sur ces aspects, en vue de la modélisation ou de la simplification des tracés.
 
