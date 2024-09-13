@@ -27,4 +27,6 @@ Il est toutefois important de vérifier ou de mettre en place une **liste à ide
 # référence ouvrage aval
 Il vous appartient aussi de déterminer la façon d'identifier l'ouvrage aval. Il peut s'agir ici soit du poste de relevage/refoulement le plus proche, soit de la station d'épuration finale.
 
+![ouvrage_amont_aval2](https://github.com/user-attachments/assets/c552c36e-3e5c-42e3-9b80-d80c3f51e5cc)
+
 Il est toutefois important de vérifier ou de mettre en place une **liste à identifiant unique** pour éviter les erreurs de frappes ou les noms multiples pour un même élément.
