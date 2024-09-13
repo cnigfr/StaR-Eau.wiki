@@ -26,7 +26,9 @@ Ce champs présent dans toutes les tables permet d'établir si l'élèment est f
 
 # localisation
 
-Ce champs, volontairement large, permet de stocker une information de localisation, il est conseillé de saisir le nom de la rue, une adresse, ou un code rivoli... Cela peut aussi être une information complémentaire pour certains élèmentstype : en façade, sous trottoir...
+Ce champs, volontairement large, permet de stocker une information de localisation, il est conseillé de saisir le nom de la rue, une adresse précise (ou une référence BAN), ou un code RIVOLI, code TOPO (ex FANTOIR)... 
+
+On évitera les éléments du type : en façade, sous voirie… dans ce champs.
 
 ---
 
