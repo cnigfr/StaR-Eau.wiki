@@ -28,7 +28,11 @@ Ce champs présent dans toutes les tables permet d'établir si l'élément est f
 
 # localisation
 
-Ce champs, volontairement large, permet de stocker une information de localisation, il est conseillé de saisir le nom de la rue, une adresse précise (ou une référence BAN), ou un code RIVOLI, code TOPO (ex FANTOIR)... 
+Ce champs, volontairement large, permet de stocker une information de localisation, il est conseillé de saisir :
+* le nom de la rue, 
+* le [code TOPO] (https://data.economie.gouv.fr/explore/dataset/topo-fichier-des-entites-topographiques/)
+* le [code FANTOIR ou appelé encore code RIVOLI](https://adresse.data.gouv.fr/fantoir), _(le code TOPO doit être privilégié)_
+* une [adresse précise (ou une référence BAN)](https://adresse.data.gouv.fr/donnees-nationales) dans le cas d'un ouvrage ou d'un élément ponctuel situé dans un lieu avec adresse.
 
 On évitera les éléments du type : en façade, sous voirie… dans ce champs.
 
