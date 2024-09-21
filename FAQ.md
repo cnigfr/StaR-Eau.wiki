@@ -1,6 +1,6 @@
 # Questions fréquentes et aide à la saisie
 
-Général = :paperclip: / ASS =  :toilet: / AEP = :droplet: / PLUVIAL = :cloud_with_rain: 
+Général = :paperclip: / ASS = :toilet: / AEP = :droplet: / PLUVIAL = :cloud_with_rain: 
 
 ***
 ## :paperclip:  Comment saisir les dimensions des ouvrages ou canalisations ?
