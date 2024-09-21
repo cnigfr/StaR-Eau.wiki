@@ -1,17 +1,17 @@
 # Questions fréquentes et aide à la saisie
 
-Général = 📄 / ASS = 🚽 / AEP = 💧 / PLUVIAL = 🌧️
+Général = :paperclip: / ASS =  :toilet: / AEP = :droplet: / PLUVIAL = :cloud_with_rain: 
 
 ***
-## 📄 Comment saisir les dimensions des ouvrages ou canalisations ?
+## :paperclip:  Comment saisir les dimensions des ouvrages ou canalisations ?
 [gestions des dimensions](dimensions)
 ***
-## 📄 Comment saisir les dates ?
+## :paperclip: Comment saisir les dates ?
 [gestions des dates](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#gestion-des-dates)
 ***
-## 🚽 Comment saisir un branchement assainissement ?
+## :toilet: Comment saisir un branchement assainissement ?
 [saisie des branchements assainissement](ass_canalisation_branchement)
 ***
-## 📄 A quoi sert le champs "fictif" ? 
+## :paperclip: A quoi sert le champs "fictif" ? 
 [champs booléen "fictif"](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#champs-fictif)
 ***
