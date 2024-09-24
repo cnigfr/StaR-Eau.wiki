@@ -16,7 +16,7 @@ Cette table n'a pas vocation à être chargée dans les projets.
 
 Ce champs présent dans toutes les tables permet d'établir si l'élément est fictif ou virtuel. Cela peut être le cas pour un cheminement complexe de canalisation dans une installation, mais dont la représentation est symbolique et permet la continuité hydraulique.
 
-![conduitefictive400](https://github.com/user-attachments/assets/8411d495-2f0b-409c-ab2e-575d8f4f1273)
+![fictive2](https://github.com/user-attachments/assets/900027e4-7b9c-4146-8772-1db4cf879654)
 
 ---
 
