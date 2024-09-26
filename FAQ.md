@@ -11,3 +11,4 @@ Général = :paperclip: / ASS = :toilet: / AEP = :droplet: / PLUVIAL = :cloud_wi
 ***
 ## :paperclip: [A quoi sert le champs "fictif" ?](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#champs-fictif) 
 ***
+## :paperclip: [Pourquoi ne pas fournir de gabarit ou le modèle en **.shp** ?](Format de fichier)
