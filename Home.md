@@ -39,7 +39,7 @@ N'hésiter pas à signaler, commenter, proposer, mais aussi à participer. Soyez
 # [Modèle de données StaR-Eau](accueil-modele)
 
 - [Modele](mcd-modele)
-- voir le modèle avec SchemaSpy : [Schema](https://stareau.pasq.fr/index.html)
+- voir le modèle avec SchemaSpy : [SchemaSPy](https://stareau.pasq.fr/schema/index.html)
 
 ---
 
