@@ -11,9 +11,7 @@ Général = :paperclip: / ASS = :toilet: / AEP = :droplet: / PLUVIAL = :cloud_wi
 ***
 ## :paperclip: [A quoi sert le champs "fictif" ?](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#champs-fictif) 
 ***
-<<<<<<< HEAD
 ## :paperclip: [Pourquoi ne pas fournir de gabarit ou le modèle en **.shp** ?](Format_de_fichier)
-=======
+***
 ## :toilet: :droplet: [Pourquoi y-a-t-il des pièces topo et hors topo ?](https://github.com/cnigfr/Reseaux-eaux/wiki/piece#type-de-pi%C3%A8ces-dans-les-r%C3%A9seaux-de-canalisations) 
 ***
->>>>>>> 5d2e070 (modified:   FAQ.md)
