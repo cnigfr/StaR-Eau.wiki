@@ -32,3 +32,7 @@ Ceci est proposé à titre d'exemple
 ![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/dimension_regards_rond.png)
 
 ---
+## Pour mémoire :
+
+diamètre nominal (DN)
+Définition selon la norme EN 805: désignation numérique du diamètre d'un composant, laquelle est un nombre entier approximativement égal à la dimension réelle en millimètres. Ceci s'applique soit au diamètre intérieur (DN/ID) soit au diamètre extérieur (DN/OD).
