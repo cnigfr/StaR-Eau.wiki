@@ -22,7 +22,7 @@ Décompressez dans le répertoire de votre choix, vous obtiendrez :
 
 - collections : contient la symbologie (répertoire compatible avec resource sharing)
 - Documentation : la documentation officielle, ainsi que les images du wiki
-- Standard Star-Eau : contient tous les fichiers relatifs aux standard
+- Standard Star-Eau : contient tous les fichiers relatifs au standard
 
 ## Test Sans installation
 

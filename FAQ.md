@@ -15,3 +15,5 @@ Général = :paperclip: / ASS = :toilet: / AEP = :droplet: / PLUVIAL = :cloud_wi
 ***
 ## :toilet: :droplet: [Pourquoi y-a-t-il des pièces topo et hors topo ?](https://github.com/cnigfr/Reseaux-eaux/wiki/piece#type-de-pi%C3%A8ces-dans-les-r%C3%A9seaux-de-canalisations) 
 ***
+## :paperclip: [Pourquoi des géométries simples ?](choix_des_geometries) 
+***
