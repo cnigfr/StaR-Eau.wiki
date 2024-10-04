@@ -17,3 +17,5 @@ Général = :paperclip: / ASS = :toilet: / AEP = :droplet: / PLUVIAL = :cloud_wi
 ***
 ## :paperclip: [Pourquoi des géométries simples ?](choix_des_geometries) 
 ***
+## :paperclip: [Pourquoi autant d'ID et comment cela fonctionne ?](gestion_des_id)
+***
