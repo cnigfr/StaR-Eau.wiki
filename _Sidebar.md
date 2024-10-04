@@ -6,8 +6,9 @@
 * [SchemaSpy](https://stareau.pasq.fr/schema/index.html)
 
 ## tables et aide à la saisie
-* [table](table_matiere) explication des tables
 * [FAQ](FAQ) ou comment…?
+* [table](table_matiere) explication des tables
+
 
 ---
 # [Symbologie StaR-Eau](accueil-symbologie)
