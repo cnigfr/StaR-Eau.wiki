@@ -180,7 +180,7 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
   - type d'usager
   - référence
 
-- [ass_raccord_branchement](ass_raccord_branchement)
+- [ass_raccord](ass_raccord)
 
   - type de raccord
   - référence à la canalisation
@@ -250,7 +250,7 @@ tables spécifiques à l'eau potable
 - [aep_canalisation_branchement](aep_canalisation_branchement) :-1:
 - [aep_piece_branchement](aep_piece_branchement) :-1:
 - [aep_point_livraison](aep_point_livraison) :-1:
-- [aep_raccord_branchement](aep_raccord_branchement) :-1:
+- [aep_raccord](aep_raccord) :-1:
 - [aep_vanne_branchement](aep_vanne_branchement) :-1:
 
 # autres tables :-1:

@@ -1,4 +1,4 @@
-`ASS` `ass_raccord_branchement` :link: `noeud_reseau`
+`ASS` `ass_raccord` :link: `noeud_reseau`
 
 Les raccords sont les pièces qui permettent la connexion entre la canalisation de branchement et la canlisation principale.
 **Ils ne sont pas topologiques, non coupants ou non sécants, avec la canalisation principale**
@@ -38,5 +38,5 @@ Ceci permet de localiser et de répertorier rapidement les branchements présent
 > une requête simple permet de connaître le nombre de branchements sur un tronçon.
 
 ```sql
-SELECT ref_canalisation, COUNT(1) FROM ass_raccord_branchement GROUP BY ref_canalisation
+SELECT ref_canalisation, COUNT(1) FROM ass_raccord GROUP BY ref_canalisation
 ```

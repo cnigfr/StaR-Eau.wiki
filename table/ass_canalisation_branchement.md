@@ -4,7 +4,7 @@
 
 La partie branchement a été séparé du réseau principal, car le groupe de travail a considéré que la topologie serait trop complexe à gérer en incluant les branchements.
 
-Cependant, chaque branchement commence et fini par un noeud. en assainissement, ceux-ci sont représenté par un [point de collecte](ass_point_collecte) et une [pièce de raccord](ass_raccord_branchement) sur la conduite principale.
+Cependant, chaque branchement commence et fini par un noeud. en assainissement, ceux-ci sont représenté par un [point de collecte](ass_point_collecte) et une [pièce de raccord](ass_raccord) sur la conduite principale.
 
 La saisie se fera, si possible, dans le sens d'écoulement.
 
