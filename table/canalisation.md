@@ -22,11 +22,15 @@ Voir la [page dédiée](materiau)
 
 # [mode de circulation](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_mode_circulation.csv)
 
-Le mode de circulation détermine si la conduite est gravitaire, sous-pression, sous vide.
+Le mode de circulation détermine comment les eaux se déplace dans la conduite.
 
-Dans tous les cas, le mode gravitaire est un déplacement des masses liquides uniquement par la force de la gravité, sans utiliser de machines pour mettre l’eau en pression.
+Ceci s'applique au conduite d'eau potable et d'assainissement.Dans tous les cas, le mode gravitaire est un déplacement des masses liquides uniquement par la force de la gravité, sans utiliser de machines pour mettre l’eau en pression. Il a toutefois un sens différent suivi le type de réseau.
 
-Ceci s'applique au conduite d'eau potable et d'assainissement.
+Le terme refoulement est ici employé pour toute canalisation dont le liquide est mis sous pression par un appareil.
+
+Le schéma suivant :
+
+![mode_circulation](https://github.com/user-attachments/assets/ff242bab-0125-4497-9b5e-4514b087ed11)
 
 # [type de pose](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_type_pose.csv)
 
