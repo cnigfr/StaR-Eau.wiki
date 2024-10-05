@@ -30,7 +30,7 @@ table qui alimente les autres tables
 
 - [données générales](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale)
 
-  - Champs fictif
+  - Champ fictif
   - Gestion des dates
   - localisation
   - Maitre d'ouvrage, exploitant et entreprise
