@@ -7,3 +7,8 @@ Les différentes informations, bien que simplifiées dans cette table, permetten
 Ces informations sont à demander et doivent être fournies par le releveur.
 
 Ces points peuvent être virtuels et servir de point de référence ou d'accroche pour le dessin du réseau ou des ouvrages. Ils peuvent aussi être le reflet de l'emplacement de repères physiques, tel que des boules de détection.
+
+## référence du Z
+Les différentes positions de la liste permettent de situer le Z relevé.
+
+![reference_z drawio](https://github.com/user-attachments/assets/c16f23a4-1886-44e7-a2d2-87c227a93249)
