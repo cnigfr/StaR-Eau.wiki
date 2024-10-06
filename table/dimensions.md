@@ -29,7 +29,7 @@ les unités s'appliquent pour les 6 champs de dimension, exemple : si vous indiq
 Ceci est proposé à titre d'exemple.La cote prise doit toujours être à l'endroit le large ou le plus représentatif de l'emprise de l'ouvrage.
 
 ![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/prise_dimension_canalisation.png)
-![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/dimension_regards_rond.png)
+![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/dimension_regards.png)
 
 ---
 ## Pour mémoire :
