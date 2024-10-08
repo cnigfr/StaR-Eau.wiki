@@ -14,7 +14,7 @@ Cette table n'a pas vocation à être chargée dans les projets.
 
 # Champ fictif
 
-Ce champ présent dans toutes les tables permet d'établir si l'élément est fictif ou virtuel. Cela peut être le cas pour un cheminement complexe de canalisation dans une installation, mais dont la représentation est symbolique et permet la continuité hydraulique.
+Ce champ présent dans toutes les tables permet d'établir si l'élément est fictif ou virtuel. Cela peut être le cas pour un cheminement complexe de canalisation dans une installation, mais dont la représentation est symbolique et permet la continuité hydraulique. voir aussi [deveroir d'orage](deversoir_orage)
 
 ![fictive2](https://github.com/user-attachments/assets/900027e4-7b9c-4146-8772-1db4cf879654)
 
