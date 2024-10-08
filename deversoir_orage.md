@@ -1,6 +1,8 @@
-Comment représenter les équipements et autres liaison entre les éléments ?
+# Comment représenter les équipements et autres liaisons ?
 
-Exemple : Schéma d'un ouvrage
+## Exemple 
+
+Schéma d'un ouvrage
 
 ![deversoir_degrilleur1](https://github.com/user-attachments/assets/263d7518-a87f-43aa-8036-71f1702ba383)
 
