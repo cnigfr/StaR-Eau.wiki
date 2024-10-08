@@ -8,4 +8,4 @@ Schéma d'un ouvrage
 
 Sa représentation dans le modéle
 
-![deversoir_degrilleur2](https://github.com/user-attachments/assets/da1ab6d7-14ff-4336-94bf-5e07e5390da0)
+![deversoir_degrilleur2](https://github.com/user-attachments/assets/38dfcc23-ffa3-4710-aa22-739361c15318)
