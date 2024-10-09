@@ -26,7 +26,7 @@ Le mode de circulation détermine comment les eaux se déplace dans la conduite.
 
 Ceci s'applique au conduite d'eau potable et d'assainissement.Dans tous les cas, le mode gravitaire est un déplacement des masses liquides uniquement par la force de la gravité, sans utiliser de machines pour mettre l’eau en pression. Il a toutefois un sens différent suivi le type de réseau.
 
-Le terme refoulement est ici employé pour toute canalisation dont le liquide est mis sous pression par un appareil.
+Le terme refoulement est ici employé pour toute canalisation dont le liquide est mis en pression par un appareil.
 
 Le schéma suivant :
 
