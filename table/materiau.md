@@ -17,7 +17,7 @@ La colonne _stardt_ fait référence à la liste matériau présente dans le gé
 # colonne ref13508
 La colonne _ref13508_ fait référence au code complet de la norme [nf-en-135082-a1](https://www.boutique.afnor.org/fr-fr/norme/nf-en-135082-a1/investigation-et-evaluation-des-reseaux-devacuation-et-dassainissement-a-le/fa173288/37786#AreasStoreProductsSummaryView) Investigation et évaluation des réseaux d'évacuation et d'assainissement à l'extérieur des bâtiments - Partie 2 : système de codage de l'inspection visuelle.
 
-Le code complet correspond à la concaténation du code principal des matériau constituant la structure du collecteur (ACD) et des codes caractéristiques du tableau C4 de la norme. ACDAA = aminate-ciment
+Le code complet correspond à la concaténation du code principal des matériau constituant la structure du collecteur (ACD) et des codes caractéristiques du tableau C4 de la norme. ACDAA = amiante-ciment
 
 # catégorie
 Les matériaux sont aussi rangé par catégorie ou famille de matériau. cette nomenclature s'appuie sur les définitions suivantes :
