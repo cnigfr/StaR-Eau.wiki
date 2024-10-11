@@ -18,6 +18,9 @@ Idem en eau potable.
 ## tampon
 ![tampon](https://tpdemain.com/wp-content/uploads/2023/02/d61ef44c-9936-42b6-90eb-1d9d1ab2b12d.jpeg)
 
+## tampon ajouré
+![tampon](https://www.soval.fr/wp-content/uploads/2024/07/kantum_grille_d400.jpg) source soval
+
 ## bouche à clé
 ![bac](https://tpdemain.com/wp-content/uploads/2023/02/769a033d-b34c-481b-bc20-41e4d2dbfcf6.jpeg)
 
