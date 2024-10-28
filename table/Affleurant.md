@@ -7,6 +7,8 @@ Les affleurants sont à lier au PCRS, si possible. Cette table permet de répond
 _Exemple :_ En assainissement, le tampon d'un regard est rarement à la vertical du nœud de réseau. Ceci implique pour les ouvrages importants, une différence notable (>40cm) entre le tracé du réseau et les affleurants, notamment pour le classement en classe de précision A. Idem en eau potable.
 
 ![regard non axial](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/regard_non_axial.png)
+![regard_affleurants_vertices](https://github.com/user-attachments/assets/8c13c117-9a1a-4f0b-b0de-9b1ef1274733)
+![regard_affleurants](https://github.com/user-attachments/assets/9917cb61-344a-4900-aec6-340e1eb8fff5)
 
 Idem en eau potable.
 
