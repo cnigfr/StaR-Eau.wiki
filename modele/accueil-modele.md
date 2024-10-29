@@ -2,8 +2,7 @@
 
 Vous êtes dans la partie modèle de données du groupe de travail Standards SIG de l'Astee (Association Scientifique et Technique pour l'Eau et l'assainissement) est mis à disposition selon les termes de la licence _Creative Commons Attribution 4.0 International_.
 
-# APPEL A COMMENTAIRES EN COURS
-![appel](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/logo/appel_commentaire.png)
+# APPEL A COMMENTAIRES FINI
 
 [voir la page d'accueil](https://github.com/cnigfr/Reseaux-eaux/wiki)
 
