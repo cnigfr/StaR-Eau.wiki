@@ -50,13 +50,14 @@ Ainsi, chaque table conserve un id_nom_table afin de
  de la table
 - permettre la gestion d'une relation entre les éléments
 - permettre de conserver les identifiants existants des bases déjà en place
-- certains logiciels n'accepte pas de table sans clé primaire.
-- il faut penser aux relations avec d'éventuelles autres bases de donénes non SIG.
+- certains logiciels n'acceptent pas de table sans clé primaire.
+- il faut penser aux relations avec d'éventuelles autres bases de données non SIG.
 
 # gestion numérique ou ?
 Par ailleurs, dans les scripts SQL POSTGRES/POSTGIS, les identifiants sont rédigés de 3 façons afin de laisser les administrateur de base choisir (commenter ou décommenter la ligne dans le script).
 En geopackage, un FID entier est ajouté par défaut.
-Pour d'autres bases, merci de laisser votre contibution.
+
+**Pour d'autres bases, merci de laisser votre contribution.**
 
 > id_xxxxx text NOT NULL DEFAULT gen_random_uuid(), 
 > pour POSTGRESQL >= version 13 créé un uuid par défaut
