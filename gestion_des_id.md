@@ -1,8 +1,8 @@
 Il existe plusieurs champs d'identifiant dans le modèle.
 
-Le modéle développé pour POSTGIS fonctionne en héritage. Cette fonction n'est pas gérée par toutes les bases de données. Toutefois pour permettre la traduction des différentes bases ou fichiers, il a été choisi de garder les identifiants des table fille.
+Le modèle développé pour POSTGIS fonctionne en héritage. Cette fonction n'est pas gérée par toutes les bases de données. 
 
-Toutefois, le modèle se veut ouvert à d'autre base ou fichiers, des identifiants ont donc été créé sur chaque table afin de pouvoir être exporté dans des base de données ou fichiers qui gère en relation les tables.
+Toutefois, le modèle se veut ouvert à d'autres bases ou fichiers, des identifiants ont donc été créés sur chaque table afin de pouvoir être exportés dans des bases de données ou fichiers qui gèrent en relation les tables. Il a donc été choisi de garder les identifiants des tables filles.
 
 # Dans postgresql/postgis
 
