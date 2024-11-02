@@ -59,7 +59,7 @@ Dans le répertoire **[Standard StaR-Eau / base postgis](https://github.com/cnig
 
 Certains ajustements sont sûrement nécessaires suivant votre base de données, votre montage ou habitude de travail. N'hésiter pas à lire les commentaires dans les fichiers.
 
-Ces fichiers créent 7 schémas commençant par stareau* et 1 afigeo*, si vous modifiez ces noms ou schémas, les fichiers de création seront à modifier.
+Ces fichiers créent 7 schémas commençant par stareau* et 1 defense*, si vous modifiez ces noms ou schémas, les fichiers de création seront à modifier.
 
 Il n'y a _aucune donnée_ fournie dans ces fichiers !
 

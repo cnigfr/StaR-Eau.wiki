@@ -12,15 +12,16 @@ En partenariat avec CNIG, de l'OFB...
 
 # [Modèle de données StaR-Eau](accueil-modele)
 
-- [Modele](mcd-modele)
-- voir le modèle avec SchemaSpy : [SchemaSPy](https://stareau.pasq.fr/schema/index.html)
+- [Vue globale du Modèle](mcd-modele)
+- voir le modèle détaillé avec [SchemaSpy](https://schemaspy.org/) : [SchemaSpy Stareau](https://stareau.pasq.fr/schema/index.html)
+- [gestion des versions](gestion_des_versions)
 
 ---
 
 ## Aide à la saisie
 
 > [!CAUTION]
-> les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais. elle seront complétée, y compris pendant l'appel à commentaires
+> les pages de ce wiki n'ont pas fait l'objet de validation en commission, elles sont ici servies pour exemple et réflexions lors des saisies d'essais. elles seront complétées au fur et à mesure des mises à jour.
 
 - une [FAQ(foire aux questions)](FAQ)
 - [table des matières](table_matiere)
