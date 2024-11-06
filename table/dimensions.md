@@ -20,13 +20,9 @@ les formes sont
 
 ![forme](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/com_forme.png)
 
-## [Unité](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_unite.csv)
-
-les unités s'appliquent pour les 6 champs de dimension, exemple : si vous indiquez 'mm' toutes les dimensions doivent être en mm
-
 ## exemple de prise de dimension
 
-Ceci est proposé à titre d'exemple.La cote prise doit toujours être à l'endroit le large ou le plus représentatif de l'emprise de l'ouvrage.
+Ceci est proposé à titre d'exemple. La cote prise doit toujours être à l'endroit le large ou le plus représentatif de l'emprise de l'ouvrage. Dans le cas évoqué, la **longueur intérieure** peut être automatisée et représente la distance entre noeuds.
 
 ![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/prise_dimension_canalisation.png)
 ![prise dimension](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/dimension_regards.png)
