@@ -11,6 +11,9 @@ Il a été préféré de conserver un maximum d'item pour pouvoir correspondre e
 Cependant après consultation, certaines lignes ne semblent pas nécessaires.
 Il vous appartient de supprimer les lignes qui vous sont inutiles, tout en veillant à la compatibilité avec le standard.
 
+# code
+Le code est l'identifiant et sert aussi d'abréviation pour les étiquettes des matériaux. 
+
 # colonne stardt
 La colonne _stardt_ fait référence à la liste matériau présente dans le géostandard [Star-DT](https://cnig.gouv.fr/IMG/documents_wordpress/2019/11/CNIG_STAR-DT_v1.0.pdf)
 
@@ -27,4 +30,4 @@ Les matériaux sont aussi rangé par catégorie ou famille de matériau. cette n
 * composite : matériau qui est constitué d’au moins deux matériaux de nature différente solidaire
 * autre : matériau ne rentrant pas dans les autres définitions
 
-Vous pouvez retrouver le tableau complet avec les étapes de sa constitution sur :[tableau](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/dictionnaires%20de%20donnees/Liste_materiaux.xlsx)
+Vous pouvez retrouver le tableau complet avec les étapes de sa constitution sur :[tableau](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/dictionnaires%20de%20donnees/archive_Liste_materiaux.xlsx)
