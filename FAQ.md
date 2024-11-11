@@ -23,4 +23,6 @@ Général = :paperclip: / ASS = :toilet: / AEP = :droplet: / PLUVIAL = :cloud_wi
 ***
 ## :cloud_with_rain: [comment représenter une noue et les engouffrements ?](noue_infiltration)
 ***
-## :toilet: :droplet: [Comment est saisie une réhabilitation de canalisation ?](rehabilitation_reseau) 
+## :toilet: :droplet: [Comment est saisie une réhabilitation de canalisation ?](rehabilitation_reseau)
+***
+## :paperclip: [Comment fonctionnent les listes de valeurs ?](liste_de_valeurs)
