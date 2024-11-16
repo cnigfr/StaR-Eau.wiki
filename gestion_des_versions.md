@@ -14,10 +14,10 @@ La version de travail et d'appel à commentaires
 ## modèle
 A la date de publication de la version stable V1 sera nommée **V2024** et sera la version de base de référence.
 
-Les versions sur github seront des versions de travail (esprit nightly version) pour développement et tests : ne pas utiliser en production et à utiliser pour le développement.
+Les versions sur github seront des versions de travail (esprit nightly version) pour développement et tests : ne pas utiliser en production et à utiliser que pour le développement.
 
-Les révisions seront publiés (si possible) __une fois par an__, normalement en fin d'année. Le nommage sera majeur **V2025**
-Elles seront, si le temps matériel le permet, précéder d'une version de test (release candidate) nommée **V2025RC** pour tests et validations.
+Les révisions seront publiées (si possible) __une fois par an__, normalement en fin d'année. Le nommage sera majeur **V2025**
+Elles seront, si le temps matériel le permet, précédées d'une version de test (release candidate) nommée **V2025RC** pour tests et validations.
 
 Le fichier de version (changelog) ne tient compte que des changements majeurs type __V2024 -> V2025__.
 
