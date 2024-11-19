@@ -1,6 +1,6 @@
 Il existe plusieurs champs d'identifiant dans le modèle.
 
-Le modèle développé pour POSTGIS fonctionne en héritage. Cette fonction n'est pas gérée par toutes les bases de données. 
+Le modèle développé pour PostGIS fonctionne en héritage. Cette fonction n'est pas gérée par toutes les bases de données. 
 
 Toutefois, le modèle se veut ouvert à d'autres bases ou fichiers, des identifiants ont donc été créés sur chaque table afin de pouvoir être exportés dans des bases de données ou fichiers qui gèrent en relation les tables. Il a donc été choisi de garder les identifiants des tables filles.
 
@@ -54,7 +54,7 @@ Ainsi, chaque table conserve un id_nom_table afin de
 - il faut penser aux relations avec d'éventuelles autres bases de données non SIG.
 
 # gestion numérique ou ?
-Par ailleurs, dans les scripts SQL POSTGRES/POSTGIS, les identifiants sont rédigés de 3 façons afin de laisser les administrateur de base choisir (commenter ou décommenter la ligne dans le script).
+Par ailleurs, dans les scripts SQL POSTGRESQL/POSTGIS, les identifiants sont rédigés de 3 façons afin de laisser les administrateur de base choisir (commenter ou dé-commenter la ligne dans le script).
 En geopackage, un FID entier est ajouté par défaut.
 
 **Pour d'autres bases, merci de laisser votre contribution.**

@@ -1,6 +1,6 @@
 `ASS` `ass_point_collecte` :link: `noeud_reseau`
 
-# [type de point de collecte](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/ass_type_point_collecte.csv)
+# [type de point de collecte](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/ass_type_point_collecte.csv)
 
 Ceci correspond au type de "boite de branchement" installée. Egalement appelé "tabouret" ou "regard de branchement".
 

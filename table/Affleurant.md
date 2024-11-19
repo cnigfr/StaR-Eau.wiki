@@ -14,7 +14,7 @@ _Exemple :_ En assainissement, le tampon d'un regard est rarement à la vertical
 
 Idem en eau potable.
 
-# [type](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_type_affleurant.csv)
+# [type](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/com_type_affleurant.csv)
 
 ## plaque
 ![plaque](https://tpdemain.com/wp-content/uploads/2023/02/031feb9a-10de-4b21-92e0-2b90f69acd16.jpeg)

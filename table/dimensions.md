@@ -14,7 +14,7 @@ Cette table n'a pas vocation à être chargée dans les projets.
 
 # Gestion des dimensions
 
-## [Forme](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/liste_complete/com_forme.csv)
+## [Forme](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/com_forme.csv)
 
 les formes sont
 
