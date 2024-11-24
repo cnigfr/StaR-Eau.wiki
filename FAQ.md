@@ -5,15 +5,15 @@ Général = :paperclip: / ASS = :toilet: / AEP = :droplet: / PLUVIAL = :cloud_wi
 ***
 ## :paperclip:  [Comment saisir les dimensions des ouvrages ou canalisations ?](dimensions)
 ***
-## :paperclip: [Comment saisir les dates ?](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#gestion-des-dates)
+## :paperclip: [Comment saisir les dates ?](https://github.com/cnigfr/StaR-Eau/wiki/donnee_generale#gestion-des-dates)
 ***
 ## :toilet: [Comment saisir un branchement assainissement ?](ass_canalisation_branchement)
 ***
-## :paperclip: [A quoi sert le champ "fictif" ?](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale#champ-fictif) 
+## :paperclip: [A quoi sert le champ "fictif" ?](https://github.com/cnigfr/StaR-Eau/wiki/donnee_generale#champ-fictif) 
 ***
 ## :paperclip: [Pourquoi ne pas fournir de gabarit ou le modèle en **.shp** ?](Format_de_fichier)
 ***
-## :toilet: :droplet: [Pourquoi y-a-t-il des pièces topo et hors topo ?](https://github.com/cnigfr/Reseaux-eaux/wiki/piece#type-de-pi%C3%A8ces-dans-les-r%C3%A9seaux-de-canalisations) 
+## :toilet: :droplet: [Pourquoi y-a-t-il des pièces topo et hors topo ?](https://github.com/cnigfr/StaR-Eau/wiki/piece#type-de-pi%C3%A8ces-dans-les-r%C3%A9seaux-de-canalisations) 
 ***
 ## :paperclip: [Pourquoi des géométries simples ?](choix_des_geometries) 
 ***

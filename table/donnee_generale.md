@@ -22,7 +22,7 @@ Ce champ présent dans toutes les tables permet d'établir si l'élément est fi
 
 # Gestion des dates
 
-![gestion des dates](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/gestion%20des%20dates.png)
+![gestion des dates](https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/modele/gestion%20des%20dates.png)
 
 ---
 

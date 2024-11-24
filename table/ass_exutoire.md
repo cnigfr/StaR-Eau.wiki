@@ -2,7 +2,7 @@
 
 # Point de rejet dans le milieu récepteur
 
-## destination ([ass_destination](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/ass_destination.csv))
+## destination ([ass_destination](https://github.com/cnigfr/StaR-Eau/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/ass_destination.csv))
 
 La destination est soit :
 - articielle : réseau pluvial, retenue...

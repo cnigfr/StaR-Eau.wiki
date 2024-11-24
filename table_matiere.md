@@ -18,17 +18,17 @@ TdM
 
 # tables principales (mères)
 
-<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/StaR-Eau/wiki/table_matiere#sommaire">haut</a></div>
 
 table qui alimente les autres tables
 
-- [Gestion des dimensions](https://github.com/cnigfr/Reseaux-eaux/wiki/dimensions)
+- [Gestion des dimensions](https://github.com/cnigfr/StaR-Eau/wiki/dimensions)
 
   - Forme
   - unité
   - exemple de prise de dimension
 
-- [données générales](https://github.com/cnigfr/Reseaux-eaux/wiki/donnee_generale)
+- [données générales](https://github.com/cnigfr/StaR-Eau/wiki/donnee_generale)
 
   - Champ fictif
   - Gestion des dates
@@ -40,7 +40,7 @@ table qui alimente les autres tables
 - [canalisation (élément linéaire)](canalisation)
 
   - noeud amont noeud aval
-  - materiau ([voir page dédiée](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau))
+  - materiau ([voir page dédiée](https://github.com/cnigfr/StaR-Eau/wiki/materiau))
   - mode de circulation
   - type de pose
   - raison de pose
@@ -56,7 +56,7 @@ table qui alimente les autres tables
 
 # tables communes
 
-<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/StaR-Eau/wiki/table_matiere#sommaire">haut</a></div>
 
 tables communes ou partagées entre AEP et ASS
 
@@ -85,9 +85,9 @@ tables communes ou partagées entre AEP et ASS
 
 # Matériau
 
-<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/StaR-Eau/wiki/table_matiere#sommaire">haut</a></div>
 
-[page dédiée au matériau](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
+[page dédiée au matériau](https://github.com/cnigfr/StaR-Eau/wiki/materiau)
 
 - colonne Stardt
 - colonne ref13508
@@ -97,7 +97,7 @@ tables communes ou partagées entre AEP et ASS
 
 # tables assainissement
 
-<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/StaR-Eau/wiki/table_matiere#sommaire">haut</a></div>
 
 tables spécifiques à l'assainissement (eaux usées et pluviales)
 
@@ -168,7 +168,7 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
 
 # branchement Assainissement
 
-<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/StaR-Eau/wiki/table_matiere#sommaire">haut</a></div>
 
 - [ass_canalisation_branchement](ass_canalisation_branchement)
 
@@ -189,7 +189,7 @@ tables spécifiques à l'assainissement (eaux usées et pluviales)
 
 # tables eau potable
 
-<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/StaR-Eau/wiki/table_matiere#sommaire">haut</a></div>
 
 tables spécifiques à l'eau potable
 
@@ -245,7 +245,7 @@ tables spécifiques à l'eau potable
 
 # branchement Eau Potable
 
-<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/StaR-Eau/wiki/table_matiere#sommaire">haut</a></div>
 
 - [aep_canalisation_branchement](aep_canalisation_branchement) :-1:
 - [aep_piece_branchement](aep_piece_branchement) :-1:
@@ -255,7 +255,7 @@ tables spécifiques à l'eau potable
 
 # autres tables :-1:
 
-<div align="right"> <a href="https://github.com/cnigfr/Reseaux-eaux/wiki/table_matiere#sommaire">haut</a></div>
+<div align="right"> <a href="https://github.com/cnigfr/StaR-Eau/wiki/table_matiere#sommaire">haut</a></div>
 
 tables de mise en relation
 

@@ -20,7 +20,7 @@ Ces champs doivent comporter l'identifiant unique noeud_reseau, ceci permet de v
 
 Voir la [page dédiée](materiau)
 
-# [mode de circulation](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/com_mode_circulation.csv)
+# [mode de circulation](https://github.com/cnigfr/StaR-Eau/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/com_mode_circulation.csv)
 
 Le mode de circulation détermine comment les eaux se déplace dans la conduite.
 
@@ -32,13 +32,13 @@ Le schéma suivant :
 
 ![mode_circulation](https://github.com/user-attachments/assets/ff242bab-0125-4497-9b5e-4514b087ed11)
 
-# [type de pose](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/com_type_pose.csv)
+# [type de pose](https://github.com/cnigfr/StaR-Eau/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/com_type_pose.csv)
 
 La liste proposée est issue de France Sans Tranchée Technologies [FSTT](https://www.fstt.org/le-sans-tranchee/#18e031320a5ef347c), à laquelle a été ajouté le type de pose en tranchée ouverte.
 
 Elle recoupe aussi bien les travaux de pose de réseaux neufs, que les travaux de réhabilitation.
 
-# [raison de pose](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/com_raison_pose.csv)
+# [raison de pose](https://github.com/cnigfr/StaR-Eau/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/com_raison_pose.csv)
 
 La raison de pose est comme son nom l'indique le pourquoi de la pose. Ceci est important pour le calcul des indicateurs et permet de différencier les extensions de réseaux de la réhabilitation ou renouvellement.
 
@@ -58,7 +58,7 @@ Ce champs sert aussi pour la modélisation ou les calculs, notamment dans le cas
 | T 180 | 1392                     |
 | T 200 | 1547                     |
 
-# [revêtement interieur](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/com_revetement_interieur.csv)
+# [revêtement interieur](https://github.com/cnigfr/StaR-Eau/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/com_revetement_interieur.csv)
 
 Le revêtement intérieur correspond soit :
 

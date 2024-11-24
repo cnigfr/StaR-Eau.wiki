@@ -1,6 +1,6 @@
 # Bienvenue
 
-![logo](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/logo/logo.png)
+![logo](https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/logo/logo.png)
 
 Dans la documentation du travail du groupe Réseaux-Eau du Standards SIG de l'Astee (Association Scientifique et Technique pour l'Eau et l'assainissement) est mis à disposition selon les termes de la licence _Creative Commons Attribution 4.0 International_.
 

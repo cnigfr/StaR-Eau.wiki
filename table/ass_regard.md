@@ -9,11 +9,11 @@ On peut considérer qu'un regard est axé sur la conduite quand l'axe de symetri
 Pour un regard non axial, l'axe n'est pas sur l'axe de conduite, sans toutefois quitté le bord extérieur de la conduite.
 Un regard est déporté lorsque que l'axe du regard (ou de la descente) est éloigné du bord de canalisation.
 
-![regards](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/regard_position.png)
+![regards](https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/modele/regard_position.png)
 
 Pour un regard déporté, il est conseillé de créer un regard borgne sur la canalaisation principale, une canalisation type "galerie" vers un regard de visite permettant l'accès.
 
-![saisie_regard_deporte](https://github.com/cnigfr/Reseaux-eaux/assets/108521114/43758cb7-9e9d-4700-812b-c161dce864b5)
+![saisie_regard_deporte](https://github.com/cnigfr/StaR-Eau/assets/108521114/43758cb7-9e9d-4700-812b-c161dce864b5)
 
 # type de descente
 Il existe plusieurs type de descente dans les regards, parfois à demeure, parfois à apporter.

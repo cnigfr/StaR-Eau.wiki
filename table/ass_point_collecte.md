@@ -1,6 +1,6 @@
 `ASS` `ass_point_collecte` :link: `noeud_reseau`
 
-# [type de point de collecte](https://github.com/cnigfr/Reseaux-eaux/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/ass_type_point_collecte.csv)
+# [type de point de collecte](https://github.com/cnigfr/StaR-Eau/blob/main/Standard%20StaR-Eau/listes%20valeurs/listes_completes/ass_type_point_collecte.csv)
 
 Ceci correspond au type de "boite de branchement" installée. Egalement appelé "tabouret" ou "regard de branchement".
 
@@ -32,7 +32,7 @@ Le type d'usager permet de connaître le type de rejet.
 Permet de saisir une **référence à un contrat** (à privilégier) ou à identifiant type gmao ou autre. La saisie est libre.
 
 # materiau
-[cf. page dédiée](https://github.com/cnigfr/Reseaux-eaux/wiki/materiau)
+[cf. page dédiée](https://github.com/cnigfr/StaR-Eau/wiki/materiau)
 
 # z_tampon, z_radier, profondeur
 Il s'agit là des altitudes connues : au niveau du tampon (au centre), à la coté radier fil d'eau moyen. Le champ profondeur peut être calculée depuis les valeurs z, ou, et plus généralement, lever directement afin de donner une indication.

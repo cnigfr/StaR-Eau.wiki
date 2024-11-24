@@ -13,8 +13,8 @@ Cette couche permet la représentation de la surface projeté au sol des ouvrage
 Les niveaux correspondent aux "étages" par rapport au sol.
 Le niveau 0, est le niveau posé sur le sol.
 
-![niveau GC](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/niveau_gc.png)
+![niveau GC](https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/modele/niveau_gc.png)
 
 Plusieurs "génies civils" peuvent donc se superposer.
 
-![vue dessus](https://github.com/cnigfr/Reseaux-eaux/blob/main/Documentation/image_documentation/modele/niveau_dessus_gc.png)
+![vue dessus](https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/modele/niveau_dessus_gc.png)

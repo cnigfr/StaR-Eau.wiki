@@ -1,4 +1,4 @@
-**[Retour à l'accueil](https://github.com/cnigfr/Reseaux-eaux/wiki)**
+**[Retour à l'accueil](https://github.com/cnigfr/StaR-Eau/wiki)**
 
 # [Modèle StaR-Eau](accueil-modele)
 

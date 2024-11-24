@@ -4,7 +4,7 @@ Vous êtes dans la partie modèle de données du groupe de travail Standards SIG
 
 # APPEL A COMMENTAIRES FINI
 
-[voir la page d'accueil](https://github.com/cnigfr/Reseaux-eaux/wiki)
+[voir la page d'accueil](https://github.com/cnigfr/StaR-Eau/wiki)
 
 ***
 
