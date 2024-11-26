@@ -16,9 +16,9 @@ code | valeur | description
 
 Sur la base des listes fournies, vous pouvez personnaliser les listes afin de mieux répondre à vos attentes.
 
-Par exemple, si vous êtes gestionnaire d'Eau potable uniquement, vous pouvez retirer des listes communes tous les éléments qui concernent l'assainissement.
+Par exemple, si vous êtes gestionnaire d'eau potable uniquement, vous pouvez retirer des listes communes tous les éléments qui concernent l'assainissement.
 
-Vous pouvez ajouter des valeurs qui sont propres à votre collectivité. Il est toutefois demandé de ne pas modifier les descriptions existante pour que lors  d'échanges, les termes restent identiques. Ne pas supprimer ou substituer de code avec vos propres valeurs.
+Vous pouvez ajouter des valeurs qui sont propres à votre collectivité. Il est toutefois demandé de ne pas modifier les descriptions existantes pour que lors  d'échanges, les termes restent identiques. **Ne pas supprimer ou substituer de code avec vos propres valeurs**.
 
 Par ailleurs, si une valeur de portée nationale vient à manquer, merci de nous soumettre votre proposition (en ISSUE) d'ajout en indiquant la valeur, sa description longue, son contexte et son usage.
 
