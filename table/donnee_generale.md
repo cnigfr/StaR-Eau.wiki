@@ -33,6 +33,7 @@ Ce champ, volontairement large, permet de stocker une information de localisatio
 * le [code TOPO] (https://data.economie.gouv.fr/explore/dataset/topo-fichier-des-entites-topographiques/)
 * le [code FANTOIR ou appelé encore code RIVOLI](https://adresse.data.gouv.fr/fantoir), _(le code TOPO doit être privilégié)_
 * une [adresse précise (ou une référence BAN)](https://adresse.data.gouv.fr/donnees-nationales) dans le cas d'un ouvrage ou d'un élément ponctuel situé dans un lieu avec adresse.
+* une autre idée peut-être d'utiliser un geocodage (type [open location](https://fr.wikipedia.org/wiki/Open_Location_Code) ou [geohash](https://fr.wikipedia.org/wiki/Geohash) mais la lecture directe n'est pas possible.
 
 On évitera les éléments du type : en façade, sous voirie… dans ce champ.
 
