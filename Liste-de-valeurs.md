@@ -1,6 +1,6 @@
 # Liste ou domaine de valeurs[1]
 
-Les listes sont établies suivants 3 entrées
+Les listes sont établies suivant 3 entrées
 
 code | valeur | description
 
@@ -43,6 +43,5 @@ Pour cela, sur la base des pratiques IGN, 4 lignes sont systématiquement ajout�
 * **Impact sur les performances** : L'indexation et le traitement des valeurs NULL peuvent parfois affecter les performances des requêtes.
 * **Risques d'erreurs** : Une mauvaise gestion des NULL peut conduire à des résultats inattendus dans les calculs ou les jointures.
 
-```[1]: La liste de valeurs est considérée comme un type simple de domaine, le concept de domaine dans les bases de données est plus riche et offre plus de fonctionnalités pour assurer l'intégrité et la cohérence des données.
 
-```
+`[1]: La liste de valeurs est considérée comme un type simple de domaine, le concept de domaine dans les bases de données est plus riche et offre plus de fonctionnalités pour assurer l'intégrité et la cohérence des données.`
