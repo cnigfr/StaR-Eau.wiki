@@ -7,7 +7,7 @@ Nom de la colonne et sa description / contenu
    * **TRVX** (Travaux)  - Représentation des objets à très grande échelle **(<1/500)**
    * **Réponse DT/DICT** - Géostandard StaR-DT (v0.4) Représentation des objets prévu dans le cadre du géostandard StaR-DT pour les réponses aux DT-DICT
 * **Type objet** - Type de représentation des objets
-    * Point : ![point](https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/point-svgrepo-com.svg)
+    * Point : ![point](https://github.com/cnigfr/StaR-Eau/wiki/image/point-svgrepo-com.svg)
     * Ligne : ![ligne](https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/polyline-pt-svgrepo-com.svg)
     * Surface : ![polygone](https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/polygon-pt-svgrepo-com.svg)
 * **Symbole** - Représentation des objets à l'échelle indiquée
