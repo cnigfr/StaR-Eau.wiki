@@ -1,1 +1,1 @@
-Ce livrable est mis à disposition par l’[ASTEE](https://www.astee.org/) sous licence [LICENCE OUVERTE v2.0/OPEN LICENCE v2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf)
+Ce livrable est mis à disposition par l’[Astee](https://www.astee.org/) sous licence [LICENCE OUVERTE v2.0/OPEN LICENCE v2.0](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf)

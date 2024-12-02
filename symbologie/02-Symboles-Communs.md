@@ -1,7 +1,7 @@
 # Conduite de collecte ou de transport
 ASS : Ouvrage souterrain d’écoulement des eaux en domaine public
 
-AEP : Assemblage de tuyaux et de leurs pièces de raccord, intégré dans le domaine public de la collectivité. Concerne tous les réseaux : de distribution et de transfert / adduction (Guide de gestion patrimoniale Onema / ASTEE)
+AEP : Assemblage de tuyaux et de leurs pièces de raccord, intégré dans le domaine public de la collectivité. Concerne tous les réseaux : de distribution et de transfert / adduction (Guide de gestion patrimoniale Onema / Astee)
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----|--------|:--------:|:--------:|--------|
@@ -10,7 +10,7 @@ AEP : Assemblage de tuyaux et de leurs pièces de raccord, intégré dans le dom
 | **TRVX** | ![ligne](https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/symbole/conduite.svg" width="50"/> | NA | NA |  |
 
 # Conduite de réseau privé
-Ouvrage souterrain d’écoulement des eaux, non intégré dans le domaine public de la collectivité. Guide de gestion patrimoniale Onema / ASTEE.
+Ouvrage souterrain d’écoulement des eaux, non intégré dans le domaine public de la collectivité. Guide de gestion patrimoniale Onema / Astee.
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----|--------|:--------:|:--------:|--------|
@@ -19,7 +19,7 @@ Ouvrage souterrain d’écoulement des eaux, non intégré dans le domaine publi
 | **TRVX** | ![ligne](https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/polyline-pt-svgrepo-com.svg) | <img src="https://github.com/cnigfr/StaR-Eau/blob/main/Documentation/image_documentation/symbole/conduite_prive.svg" width="50"/> | NA | NA |  |
 
 # Conduite abandonnée
-Ouvrage souterrain d’écoulement des eaux, n’étant plus en service, toujours intégré au domaine public de la collectivité. Guide de gestion patrimoniale Onema / ASTEE.
+Ouvrage souterrain d’écoulement des eaux, n’étant plus en service, toujours intégré au domaine public de la collectivité. Guide de gestion patrimoniale Onema / Astee.
 
 | Echelle | Type | symbole | point insertion | orienté | nom fichier |
 |:-------------:|:----|--------|:--------:|:--------:|--------|
