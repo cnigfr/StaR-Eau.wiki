@@ -200,7 +200,7 @@ tables spécifiques à l'eau potable
   - fonction
   - contenu
   - protection cathodique
-  - etage de pression
+  - étage de pression
   - type de pression
   - secteur hydraulique
   - référence
